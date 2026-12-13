@@ -7,7 +7,10 @@ const CUR_KEY="nl_currency", CART_KEY="nl_cart", REF_KEY="nl_ref";
 /* ---------- Currency ---------- */
 function getCurrency(){return localStorage.getItem(CUR_KEY)||STORE.baseCurrency;}
 function setCurrency(c){localStorage.setItem(CUR_KEY,c);location.reload();}
-function money(usd){const c=getCurrency();return STORE.symbols[c]+(usd*(STORE.rates[c]||1)).toFixed(usd%1===0?0:2);}
+function money(usd){const c=getCurrency();const v=usd*(STORE.rates[c]||1);if(c==='PKR')return STORE.symbols.PKR+Math.round(v).toLocaleString('en-US');return STORE.symbols[c]+v.toFixed(usd%1===0?0:2);}
+function mPKR(usd){return STORE.symbols.PKR+Math.round(usd*STORE.rates.PKR).toLocaleString('en-US');}
+function cartHasPakOnly(){return getCart().some(i=>{const p=PRODUCTS.find(p=>p.id===i.id);return p&&p.pakistanOnly;});}
+function cartHasMixedPak(){const cart=getCart();let pak=false,other=false;for(const i of cart){const p=PRODUCTS.find(p=>p.id===i.id);if(p&&p.pakistanOnly)pak=true;else other=true;}return pak&&other;}
 function thumbInner(p){
   if(p && p.image && (p.image.indexOf("/")>-1 || p.image.indexOf("http")>-1))
     return `<img src="${p.image}" alt="${p.name}" style="max-width:82%;max-height:82%;object-fit:contain;filter:drop-shadow(0 8px 16px rgba(0,0,0,.12))">`;
@@ -88,12 +91,17 @@ function injectFooter(){
 /* ---------- WhatsApp order ---------- */
 function waOrderText(){
   const cart=getCart();if(!cart.length)return "Hello ZD Global, I'd like to place an order.";
-  let lines="*New Order — ZD Global*%0A";
-  cart.forEach(i=>{lines+=`• ${i.qty}× ${i.name} (${i.mode==="wholesale"?"Wholesale":"Retail"}${i.color?", "+i.color:""}${i.size?", Size "+i.size:""}) — ${money(i.price*i.qty)}%0A`;});
-  lines+=`%0A*Subtotal:* ${money(cartSubtotal())}%0A*UAE delivery (30 AED):* ${money(STORE.uaeDelivery)}%0A*Total (excluding onward cargo):* ${money(cartSubtotal()+STORE.uaeDelivery)}%0A%0AFor destinations outside the UAE, my UAE cargo agent handles onward delivery and I pay their cargo charges separately.%0A%0AName:%0APhone:%0AUAE delivery address or cargo agent details:%0ADestination country:`;
+  const pak=cartHasPakOnly();
+  let lines="Hello ZD Global, I'd like to place this order:%0A";
+  for(const i of cart){lines+=`%0A- ${i.qty}x ${i.name}${i.size?(" ("+i.size+")"):""}${i.color?(" | "+i.color):""}`;}
+  if(pak){
+    lines+=`%0A*Subtotal:* ${mPKR(cartSubtotal())}%0A*Pakistan delivery (Rs 280):* Rs 280%0A*Total:* ${mPKR(cartSubtotal()+STORE.pkrDelivery)}%0A%0AThese items are sold and delivered within Pakistan only. Delivery is Rs 280 anywhere in Pakistan; we confirm on WhatsApp and dispatch after confirmation.%0A%0AName:%0APhone:%0APakistan delivery address:%0ADestination country: Pakistan`;
+  }else{
+    lines+=`%0A*Subtotal:* ${money(cartSubtotal())}%0A*UAE delivery (30 AED):* ${money(STORE.uaeDelivery)}%0A*Total (excluding onward cargo):* ${money(cartSubtotal()+STORE.uaeDelivery)}%0A%0AFor destinations outside the UAE, my UAE cargo agent handles onward delivery and I pay their cargo charges separately.%0A%0AName:%0APhone:%0AUAE delivery address or cargo agent details:%0ADestination country:`;
+  }
   return lines;
 }
-function checkoutWhatsApp(){if(getCart().some(i=>i.mode==="wholesale" && i.qty<(PRODUCTS.find(p=>p.id===i.id)?.minWholesale||STORE.wholesaleMin))){toast("Wholesale orders require at least 10 pieces per item");return;}location.href=STORE.waLink()+"?text="+waOrderText();}
+function checkoutWhatsApp(){if(cartHasMixedPak()){toast("Pakistan Only items can\u2019t be combined with other products. Please order them separately (Pakistan delivery Rs 280).");return;}if(getCart().some(i=>i.mode==="wholesale" && i.qty<(PRODUCTS.find(p=>p.id===i.id)?.minWholesale||STORE.wholesaleMin))){toast("Wholesale orders require at least 10 pieces per item");return;}location.href=STORE.waLink()+"?text="+waOrderText();}
 
 /* ---------- Scroll reveal ---------- */
 function initReveal(){

@@ -41,7 +41,7 @@
 </section>
 
 <footer class="site"><div id="siteFooter"></div></footer>
-<script src="js/data.js?v=38"></script><script src="js/main.js?v=16"></script>
+<script src="js/data.js?v=39"></script><script src="js/main.js?v=17"></script>
 <script>
   const requested = new URLSearchParams(location.search).get("category");
   let active = SHOP_CATEGORIES.some(c => c.id === requested) ? requested : "all";
@@ -64,7 +64,7 @@
           <div class="card-cat">${p.category}</div>
           <div class="card-name">${p.name}</div>
           ${p.rating?`<div class="rating">★ ${p.rating} <small>(${p.reviews})</small></div>`:""}
-          <div class="price">${money(p.price)}${p.oldPrice?`<s>${money(p.oldPrice)}</s>`:""}<span class="ws">Wholesale from ${moneyWS(p.wholesale)}</span></div>
+          <div class="price">${p.pakistanOnly?mPKR(p.price):money(p.price)}${p.oldPrice?`<s>${money(p.oldPrice)}</s>`:""}${p.wholesale?`<span class="ws">Wholesale from ${moneyWS(p.wholesale)}</span>`:`<span class="ws">${p.pakistanOnly?"Pakistan Only · Rs 280 delivery":"Retail only"}</span>`}</div>
           <a class="btn" href="product.html?id=${p.id}">View product</a>
         </div>
       </div>`).join("") : `<div class="category-empty"><span>✳</span><h3>COMING SOON</h3><p>We’re adding products to this category. Check back soon!</p><button type="button" class="btn" onclick="setCat('all')">Browse all products</button></div>`;

@@ -20,6 +20,7 @@ const STORE = {
   symbols: { USD:"$", GBP:"£", EUR:"€", AED:"AED ", PKR:"Rs " },
   groups: ["Apparel", "Caps", "Jewelry", "Makeup", "Digital Designs"],
   uaeDelivery: 30/3.67,
+  pkrDelivery: 280/278,
   wholesaleMin: 10
 };
 
@@ -42,7 +43,8 @@ const SHOP_CATEGORIES = [
   {id:"mens-trousers", name:"Men’s Trousers"},
   {id:"canopy-cover", name:"Canopy Covers"},
   {id:"ladies-polo", name:"Ladies’ Polo Shirts"},
-  {id:"digital-designs", name:"Digital Designs"}
+  {id:"digital-designs", name:"Digital Designs"},
+  {id:"pakistan-only", name:"Pakistan Only"}
 ];
 
 const PRODUCTS = [
@@ -278,6 +280,60 @@ const PRODUCTS = [
     image:"assets/img/digital-designs/label-mockup.jpg", imageBg:"#f3efe6",
     gallery:[{label:"Sample design · AI mock-up (illustrative)",src:"assets/img/digital-designs/label-mockup.jpg",original:"assets/img/digital-designs/label-mockup.jpg"}],
     galleryNote:"Sample artwork is AI-illustrative; the final design is made to your brief. Delivered digitally via WhatsApp/email — physical printing and shipping are not included.",
+    frames:[], video:""
+  },
+  {
+    id:"pk-hoodie-ski-brown", shopCategories:["pakistan-only"], group:"Apparel", category:"Hoodies",
+    name:"\u2018SKI\u2019 Embroidered Fleece Hoodie — Brown", price:5.392086330935252, wholesale:null, minWholesale:0, pakistanOnly:true,
+    oldPrice:null, rating:null, reviews:0, badge:"Pakistan Only",
+    colors:["Brown"], sizes:["S","M","L","XL","XXL"],
+    desc:"Comfortable unisex fleece hoodie with embroidered front graphic and kangaroo pocket. Sold in Pakistan and shipped only within Pakistan — delivery Rs 280 anywhere in Pakistan. Confirm size and availability on WhatsApp before ordering.",
+    image:"assets/img/pakistan-only/pakistan-hoodie-ski-brown.jpg", imageBg:"#ececea",
+    frames:[], video:""
+  },
+  {
+    id:"pk-hoodie-lakelife-sage", shopCategories:["pakistan-only"], group:"Apparel", category:"Hoodies",
+    name:"\u2018Lake Life Never Salty\u2019 Hoodie — Sage Green", price:5.392086330935252, wholesale:null, minWholesale:0, pakistanOnly:true,
+    oldPrice:null, rating:null, reviews:0, badge:"Pakistan Only",
+    colors:["Sage green"], sizes:["S","M","L","XL","XXL"],
+    desc:"Comfortable unisex fleece hoodie with embroidered front graphic and kangaroo pocket. Sold in Pakistan and shipped only within Pakistan — delivery Rs 280 anywhere in Pakistan. Confirm size and availability on WhatsApp before ordering.",
+    image:"assets/img/pakistan-only/pakistan-hoodie-lakelife-sage.jpg", imageBg:"#e8ebe6",
+    frames:[], video:""
+  },
+  {
+    id:"pk-hoodie-lakelife-olive", shopCategories:["pakistan-only"], group:"Apparel", category:"Hoodies",
+    name:"\u2018Lake Life Never Salty\u2019 Hoodie — Olive Green", price:5.392086330935252, wholesale:null, minWholesale:0, pakistanOnly:true,
+    oldPrice:null, rating:null, reviews:0, badge:"Pakistan Only",
+    colors:["Olive green"], sizes:["S","M","L","XL","XXL"],
+    desc:"Comfortable unisex fleece hoodie with embroidered front graphic and kangaroo pocket. Sold in Pakistan and shipped only within Pakistan — delivery Rs 280 anywhere in Pakistan. Confirm size and availability on WhatsApp before ordering.",
+    image:"assets/img/pakistan-only/pakistan-hoodie-lakelife-olive.jpg", imageBg:"#e6e8e3",
+    frames:[], video:""
+  },
+  {
+    id:"pk-hoodie-northern-neck-pink", shopCategories:["pakistan-only"], group:"Apparel", category:"Hoodies",
+    name:"\u2018Northern Neck\u2019 Embroidered Hoodie — Dusty Pink", price:5.392086330935252, wholesale:null, minWholesale:0, pakistanOnly:true,
+    oldPrice:null, rating:null, reviews:0, badge:"Pakistan Only",
+    colors:["Dusty pink"], sizes:["S","M","L","XL","XXL"],
+    desc:"Comfortable unisex fleece hoodie with embroidered front graphic and kangaroo pocket. Sold in Pakistan and shipped only within Pakistan — delivery Rs 280 anywhere in Pakistan. Confirm size and availability on WhatsApp before ordering.",
+    image:"assets/img/pakistan-only/pakistan-hoodie-northern-neck-pink.jpg", imageBg:"#ede7e6",
+    frames:[], video:""
+  },
+  {
+    id:"pk-hoodie-hilton-head-blue", shopCategories:["pakistan-only"], group:"Apparel", category:"Hoodies",
+    name:"\u2018Hilton Head\u2019 Octopus Hoodie — Light Blue", price:5.392086330935252, wholesale:null, minWholesale:0, pakistanOnly:true,
+    oldPrice:null, rating:null, reviews:0, badge:"Pakistan Only",
+    colors:["Light blue"], sizes:["S","M","L","XL","XXL"],
+    desc:"Comfortable unisex fleece hoodie with printed octopus graphic and kangaroo pocket. Sold in Pakistan and shipped only within Pakistan — delivery Rs 280 anywhere in Pakistan. Confirm size and availability on WhatsApp before ordering.",
+    image:"assets/img/pakistan-only/pakistan-hoodie-hilton-head-blue.jpg", imageBg:"#e9edf1",
+    frames:[], video:""
+  },
+  {
+    id:"pk-hoodie-tahoe-love-beige", shopCategories:["pakistan-only"], group:"Apparel", category:"Hoodies",
+    name:"\u2018Tahoe Love\u2019 Chenille Hoodie — Beige", price:5.392086330935252, wholesale:null, minWholesale:0, pakistanOnly:true,
+    oldPrice:null, rating:null, reviews:0, badge:"Pakistan Only",
+    colors:["Beige"], sizes:["S","M","L","XL","XXL"],
+    desc:"Comfortable unisex fleece hoodie with chenille front lettering and kangaroo pocket. Sold in Pakistan and shipped only within Pakistan — delivery Rs 280 anywhere in Pakistan. Confirm size and availability on WhatsApp before ordering.",
+    image:"assets/img/pakistan-only/pakistan-hoodie-tahoe-love-beige.jpg", imageBg:"#efede9",
     frames:[], video:""
   }
 ];

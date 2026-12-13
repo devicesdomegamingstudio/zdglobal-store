@@ -33,22 +33,24 @@
 <header class="site"><div id="siteHeader"></div></header>
 <section><div class="container" id="pd"></div></section>
 <footer class="site"><div id="siteFooter"></div></footer>
-<script src="js/data.js?v=38"></script><script src="js/main.js?v=16"></script>
+<script src="js/data.js?v=39"></script><script src="js/main.js?v=17"></script>
 <script>
   const id=new URLSearchParams(location.search).get("id");
   const p=PRODUCTS.find(x=>x.id===id)||PRODUCTS[0];
   document.title=p.name+" — ZD Global";
-  const _md=document.querySelector('meta[name="description"]');if(_md)_md.setAttribute("content",(p.desc||p.name)+" UAE delivery 30 AED.");
+  const _md=document.querySelector('meta[name="description"]');if(_md)_md.setAttribute("content",(p.desc||p.name)+(p.pakistanOnly?" Sold in Pakistan only — delivery Rs 280 anywhere in Pakistan.":" UAE delivery 30 AED."));
   if(id){const _c=document.createElement("link");_c.rel="canonical";_c.href="https://zd-global-store.vercel.app/product.html?id="+encodeURIComponent(id);document.head.appendChild(_c);
     const _og=document.querySelector('meta[property="og:url"]');if(_og)_og.setAttribute("content",_c.href);
     const _ogt=document.querySelector('meta[property="og:title"]');if(_ogt)_ogt.setAttribute("content",p.name+" — ZD Global");
     const _ogd=document.querySelector('meta[property="og:description"]');if(_ogd)_ogd.setAttribute("content",p.desc||p.name);}
   try{
     const imgUrl=(p.cardImage||p.image||"").startsWith("http")?(p.cardImage||p.image):new URL(p.cardImage||p.image||"assets/img/og-cover.jpg",location.href).href;
-    const ld={"@context":"https://schema.org","@type":"Product",name:p.name,description:(p.desc||p.name),image:imgUrl,brand:{"@type":"Brand",name:(p.brandNote||"ZD Global")},offers:{"@type":"Offer",priceCurrency:"AED",price:String(Math.round(p.price*3.67)),availability:"https://schema.org/InStock",url:location.href}};
+    const ld={"@context":"https://schema.org","@type":"Product",name:p.name,description:(p.desc||p.name),image:imgUrl,brand:{"@type":"Brand",name:(p.brandNote||"ZD Global")},offers:p.pakistanOnly?{"@type":"Offer",priceCurrency:"PKR",price:"1499",availability:"https://schema.org/InStock",url:location.href}:{"@type":"Offer",priceCurrency:"AED",price:String(Math.round(p.price*3.67)),availability:"https://schema.org/InStock",url:location.href}};
     const _s=document.createElement("script");_s.type="application/ld+json";_s.textContent=JSON.stringify(ld);document.head.appendChild(_s);
   }catch(e){}
   let sel={size:p.sizes[1]||p.sizes[0],color:p.colors[0],qty:1,mode:"retail"};
+  const pak=!!p.pakistanOnly;
+  const fmt=pak?mPKR:money;
   window._FRAMES_=[];
   function priceNow(){return sel.mode==="wholesale"?p.wholesale:p.price;}
   function draw(){
@@ -81,11 +83,11 @@
           <div class="card-cat">${p.category}</div>
           <h1>${p.name}</h1>
           ${p.rating?`<div class="rating">★ ${p.rating} <small>(${p.reviews}) reviews</small></div>`:""}
-          <div class="price">${money(unit)} <span class="ws">${sel.mode==="wholesale"?`Bulk (min ${p.minWholesale} pcs)`:`Wholesale ${moneyWS(p.wholesale)}${p.minWholesale ? "" : " · quantity on request"}`}</span></div>
+          <div class="price">${fmt(unit)} <span class="ws">${pak?"Sold in Pakistan only · Delivery Rs 280":(p.wholesale?(sel.mode==="wholesale"?`Bulk (min ${p.minWholesale} pcs)`:`Wholesale ${moneyWS(p.wholesale)}${p.minWholesale ? "" : " · quantity on request"}`):"Retail only")}</span></div>
           <p style="color:var(--muted)">${p.desc}</p>
           <div class="mode-toggle">
             <div class="opt ${sel.mode==='retail'?'active':''}" onclick="pick('mode','retail')">🛍️ Single / Retail</div>
-            ${p.minWholesale?`<div class="opt ${sel.mode==='wholesale'?'active':''}" onclick="pick('mode','wholesale')">📦 Wholesale (min ${p.minWholesale})</div>`:`<a class="opt" href="${STORE.waLink()}?text=${encodeURIComponent("Hi, I would like a wholesale quote for "+p.name)}" target="_blank" rel="noopener">📦 Ask about wholesale</a>`}
+            ${pak?"":(p.minWholesale?`<div class="opt ${sel.mode==='wholesale'?'active':''}" onclick="pick('mode','wholesale')">📦 Wholesale (min ${p.minWholesale})</div>`:`<a class="opt" href="${STORE.waLink()}?text=${encodeURIComponent("Hi, I would like a wholesale quote for "+p.name)}" target="_blank" rel="noopener">📦 Ask about wholesale</a>`)}
           </div>
           ${p.colorsImage?`<div style="margin:6px 0 6px"><div class="opt-label">Available colors (your real photos)</div><img src="${p.colorsImage}" style="width:100%;border-radius:12px;border:2px solid var(--ink)" alt="Available colors"></div>
           <p style="color:var(--muted);font-size:13px;margin:6px 0 14px">Don't see the exact shade? Just write the color you want in your WhatsApp order and we'll match it. 💬</p>`:""}
@@ -95,10 +97,10 @@
             <div class="qty"><button onclick="chg(-1)">−</button><input id="qty" value="${sel.qty}" readonly><button onclick="chg(1)">+</button></div>
             ${sel.mode==='wholesale'&&sel.qty<p.minWholesale?`<div style="color:var(--brand);font-size:13px;margin-top:6px">Min ${p.minWholesale} pcs for wholesale price</div>`:''}
           </div>
-          <button class="btn block" onclick="buyNow()">Add to cart — ${money(unit*sel.qty)}</button>
+          <button class="btn block" onclick="buyNow()">Add to cart — ${fmt(unit*sel.qty)}</button>
           <a class="btn ghost block" style="margin-top:10px" href="${STORE.waLink()}?text=${encodeURIComponent('Hi, I want to ask about: '+p.name)}" target="_blank">💬 Ask on WhatsApp</a>
           <div class="specs" style="border-top:1px solid var(--line);margin-top:22px;padding-top:18px;color:var(--muted);font-size:14px">
-            🚚 UAE delivery: 30 AED, including delivery to your UAE cargo agent.<br>🌍 Outside UAE: your cargo agent arranges onward delivery; cargo charges are paid by you separately.<br>💬 Ask us about availability and wholesale
+            ${pak?'🚚 Sold and delivered <b>within Pakistan only</b> — delivery Rs 280 anywhere in Pakistan.<br>💬 Order confirmed on WhatsApp; we dispatch after confirmation.<br>💬 Ask us about availability and sizes':'🚚 UAE delivery: 30 AED, including delivery to your UAE cargo agent.<br>🌍 Outside UAE: your cargo agent arranges onward delivery; cargo charges are paid by you separately.<br>💬 Ask us about availability and wholesale'}
           </div>
         </div>
       </div>`;

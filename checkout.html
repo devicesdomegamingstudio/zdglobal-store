@@ -40,7 +40,7 @@
     <div class="checkout-layout" id="layout">
 
       <form id="coForm" onsubmit="placeOrder(event)">
-        <div class="notice">🚚 UAE delivery costs 30 AED, including delivery to your UAE cargo agent. For destinations outside the UAE, your cargo agent arranges onward delivery and you pay their charges separately. Provide your UAE delivery address or cargo agent details below.</div>
+        <div class="notice" id="shipNotice">🚚 UAE delivery costs 30 AED, including delivery to your UAE cargo agent. For destinations outside the UAE, your cargo agent arranges onward delivery and you pay their charges separately. Provide your UAE delivery address or cargo agent details below.</div>
 
         <h3>Contact</h3>
         <div class="field"><label>Full name</label><input required name="name" placeholder="John Smith" autocomplete="name" enterkeyhint="next"></div>
@@ -78,8 +78,8 @@
 
 <footer class="site"><div id="siteFooter"></div></footer>
 
-<script src="js/data.js?v=38"></script>
-<script src="js/main.js?v=16"></script>
+<script src="js/data.js?v=39"></script>
+<script src="js/main.js?v=17"></script>
 <script>
 
   function drawSummary(){
@@ -89,13 +89,17 @@
       document.getElementById("emptyMsg").innerHTML = `<div class="empty"><h3>Nothing to check out</h3><a class="btn" href="products.html">Browse products</a></div>`;
       document.getElementById("layout").style.display="none"; return;
     }
+    const pak = cartHasPakOnly();
+    const fmt = pak ? mPKR : money;
     const sub = cartSubtotal();
-    const ship = STORE.uaeDelivery;
+    const ship = pak ? STORE.pkrDelivery : STORE.uaeDelivery;
     const total = sub + ship;
+    const shipLabel = pak ? "Pakistan delivery (Rs 280)" : "UAE delivery (30 AED)";
+    if (pak) { const n = document.getElementById("shipNotice"); if (n) n.innerHTML = "🚚 These items are sold and delivered within Pakistan only. Delivery is Rs 280 anywhere in Pakistan. Order is confirmed on WhatsApp and we dispatch after confirmation. Provide your Pakistan delivery address and phone below."; }
     sum.innerHTML = `<h3 style="margin:0 0 12px">Order summary</h3>
       ${cart.map(i=>`<div class="summary-row"><span>${i.qty}× ${i.name} ${i.size?("("+i.size+")"):""}</span><span>${money(i.price*i.qty)}</span></div>`).join("")}
-      <div class="summary-row"><span>UAE delivery (30 AED)</span><span>${money(ship)}</span></div>
-      <div class="summary-row total"><span>Total</span><span>${money(total)}</span></div><p style="font-size:13px">Onward cargo charges outside the UAE are not included and are paid separately to your cargo agent.</p>`;
+      <div class="summary-row"><span>${shipLabel}</span><span>${fmt(ship)}</span></div>
+      <div class="summary-row total"><span>Total</span><span>${fmt(total)}</span></div><p style="font-size:13px">${pak ? "Sold and delivered within Pakistan only; delivery Rs 280 anywhere in Pakistan. No online payment — order confirmed on WhatsApp." : "Onward cargo charges outside the UAE are not included and are paid separately to your cargo agent."}</p>`;
   }
 
   function placeOrder(e){
@@ -103,6 +107,8 @@
     const cart = getCart();
     if (!cart.length) return;
     const data = Object.fromEntries(new FormData(e.target).entries());
+    if (cartHasMixedPak()){toast("Pakistan Only items can't be combined with other products. Please order them separately.");return;}
+    if (cartHasPakOnly() && data.country!=="Pakistan"){toast("Pakistan Only items can only be delivered within Pakistan. Please select Pakistan as the country.");return;}
     if (cart.some(i=>i.mode==="wholesale" && i.qty<(PRODUCTS.find(p=>p.id===i.id)?.minWholesale||STORE.wholesaleMin))){toast("Wholesale orders require at least 10 pieces per item");return;}
     const details=`\n\nCustomer details\nName: ${data.name}\nEmail: ${data.email}\nPhone: ${data.phone}\nUAE address or cargo agent: ${data.addr}, ${data.city}, ${data.state || ""}, ${data.zip || ""}\nDestination country: ${data.country}`;
     location.href=STORE.waLink()+"?text="+waOrderText()+encodeURIComponent(details);
