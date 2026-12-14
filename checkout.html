@@ -1,58 +1,74 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (gtm.js) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5S2FQGKR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Checkout — NORTHLOOM</title>
-<link rel="stylesheet" href="css/style.css">
+<meta name="google-site-verification" content="uKUKTvuesNzXdoMh7j5mKC8y9LazRNlz3-3pFf7dWhU">
+<meta name="description" content="ZD Global checkout.">
+<meta name="theme-color" content="#291253">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<meta name="robots" content="noindex,nofollow">
+<link rel="canonical" href="https://zd-global-store.vercel.app/checkout.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZD Global">
+<meta property="og:title" content="Checkout — ZD Global">
+<meta property="og:description" content="ZD Global checkout.">
+<meta property="og:url" content="https://zd-global-store.vercel.app/checkout.html">
+<meta property="og:image" content="https://zd-global-store.vercel.app/assets/img/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Checkout — ZD Global">
+<meta name="twitter:description" content="ZD Global checkout.">
+<meta name="twitter:image" content="https://zd-global-store.vercel.app/assets/img/og-cover.jpg">
+<title>Checkout — ZD Global</title>
+<link rel="stylesheet" href="css/style.css?v=15">
 </head>
 <body>
 <header class="site"><div id="siteHeader"></div></header>
 
 <section>
   <div class="container">
-    <div class="section-head"><div><h2>Checkout</h2><p>Worldwide delivery from Pakistan</p></div></div>
+    <div class="section-head"><div><h2>Checkout</h2><p>International orders from the UAE</p></div></div>
 
     <div id="emptyMsg"></div>
-    <div style="display:grid;grid-template-columns:1.5fr .9fr;gap:34px;align-items:start" id="layout">
+    <div class="checkout-layout" id="layout">
 
       <form id="coForm" onsubmit="placeOrder(event)">
-        <div class="notice">🌍 <b>International customers:</b> Enter your address exactly as it should appear on the courier label. We ship via DHL / FedEx / Pakistan Post with tracking.</div>
+        <div class="notice" id="shipNotice">🚚 UAE delivery costs 30 AED, including delivery to your UAE cargo agent. For destinations outside the UAE, your cargo agent arranges onward delivery and you pay their charges separately. Provide your UAE delivery address or cargo agent details below.</div>
 
         <h3>Contact</h3>
-        <div class="field"><label>Full name</label><input required name="name" placeholder="John Smith"></div>
+        <div class="field"><label>Full name</label><input required name="name" placeholder="John Smith" autocomplete="name" enterkeyhint="next"></div>
         <div class="field row2">
-          <div><label>Email</label><input required type="email" name="email" placeholder="you@email.com"></div>
-          <div><label>Phone / WhatsApp</label><input required name="phone" placeholder="+1 555 123 4567"></div>
+          <div><label>Email</label><input required type="email" name="email" placeholder="you@email.com" autocomplete="email" inputmode="email" enterkeyhint="next"></div>
+          <div><label>Phone / WhatsApp</label><input required name="phone" type="tel" placeholder="+971 54 000 0000" autocomplete="tel" inputmode="tel" enterkeyhint="next"></div>
         </div>
 
-        <h3 style="margin-top:8px">Shipping address</h3>
-        <div class="field"><label>Address</label><input required name="addr" placeholder="123 Street Name"></div>
+        <h3 style="margin-top:8px">UAE delivery address / cargo agent</h3>
+        <div class="field"><label>Address</label><input required name="addr" placeholder="123 Street Name" autocomplete="street-address" enterkeyhint="next"></div>
         <div class="field row2">
-          <div><label>City</label><input required name="city" placeholder="London"></div>
-          <div><label>Postal code</label><input name="zip" placeholder="EC1A 1BB"></div>
+          <div><label>City</label><input required name="city" placeholder="Dubai" autocomplete="address-level2" enterkeyhint="next"></div>
+          <div><label>Postal code</label><input name="zip" placeholder="00000" autocomplete="postal-code" inputmode="text" enterkeyhint="next"></div>
         </div>
         <div class="field row2">
           <div><label>Country</label>
-            <select name="country" required>
+            <select name="country" required autocomplete="country-name">
               <option value="">Select…</option>
               <option>United States</option><option>United Kingdom</option><option>United Arab Emirates</option>
               <option>Saudi Arabia</option><option>Germany</option><option>France</option><option>Canada</option>
               <option>Australia</option><option>Pakistan</option><option>Other</option>
             </select>
           </div>
-          <div><label>State / Province</label><input name="state" placeholder="e.g. Texas / Dubai"></div>
+          <div><label>State / Province</label><input name="state" placeholder="e.g. Dubai / Sharjah" autocomplete="address-level1" enterkeyhint="done"></div>
         </div>
 
-        <h3 style="margin-top:8px">Payment method</h3>
-        <div class="pay-opts" id="payOpts">
-          <div class="pay active" onclick="pickPay(this,'Stripe / Card')"><b>💳 Card</b><small>Visa, Mastercard, Amex (Stripe)</small></div>
-          <div class="pay" onclick="pickPay(this,'PayPal')"><b>🅿️ PayPal</b><small>Pay with your PayPal balance</small></div>
-          <div class="pay" onclick="pickPay(this,'Bank Transfer')"><b>🏦 Bank / Wise</b><small>Manual invoice (good for wholesale)</small></div>
-        </div>
-
-        <button class="btn block" type="submit">Place order</button>
-        <p style="color:var(--muted);font-size:13px;margin-top:10px">🔒 This is a demo store. No real payment is taken. Connect Stripe / PayPal to go live.</p>
+        <button class="btn block" type="submit">Continue on WhatsApp</button>
+        <p style="color:var(--muted);font-size:13px;margin-top:10px">Your order and delivery details will be confirmed on WhatsApp. No online payment is taken here.</p>
       </form>
 
       <div class="cart-summary" id="summary"></div>
@@ -62,11 +78,9 @@
 
 <footer class="site"><div id="siteFooter"></div></footer>
 
-<script src="js/data.js"></script>
-<script src="js/main.js"></script>
+<script src="js/data.js?v=43"></script>
+<script src="js/main.js?v=17"></script>
 <script>
-  let method = "Stripe / Card";
-  function pickPay(el, m){ method=m; document.querySelectorAll(".pay").forEach(p=>p.classList.remove("active")); el.classList.add("active"); }
 
   function drawSummary(){
     const cart = getCart();
@@ -75,13 +89,17 @@
       document.getElementById("emptyMsg").innerHTML = `<div class="empty"><h3>Nothing to check out</h3><a class="btn" href="products.html">Browse products</a></div>`;
       document.getElementById("layout").style.display="none"; return;
     }
+    const pak = cartHasPakOnly();
+    const fmt = pak ? mPKR : money;
     const sub = cartSubtotal();
-    const ship = sub >= 99 ? 0 : 14;
+    const ship = pak ? STORE.pkrDelivery : STORE.uaeDelivery;
     const total = sub + ship;
+    const shipLabel = pak ? "Pakistan delivery (Rs 280)" : "UAE delivery (30 AED)";
+    if (pak) { const n = document.getElementById("shipNotice"); if (n) n.innerHTML = "🚚 These items are sold and delivered within Pakistan only. Delivery is Rs 280 anywhere in Pakistan. Order is confirmed on WhatsApp and we dispatch after confirmation. Provide your Pakistan delivery address and phone below."; }
     sum.innerHTML = `<h3 style="margin:0 0 12px">Order summary</h3>
       ${cart.map(i=>`<div class="summary-row"><span>${i.qty}× ${i.name} ${i.size?("("+i.size+")"):""}</span><span>${money(i.price*i.qty)}</span></div>`).join("")}
-      <div class="summary-row"><span>Shipping</span><span>${ship?money(ship):"FREE"}</span></div>
-      <div class="summary-row total"><span>Total</span><span>${money(total)}</span></div>`;
+      <div class="summary-row"><span>${shipLabel}</span><span>${fmt(ship)}</span></div>
+      <div class="summary-row total"><span>Total</span><span>${fmt(total)}</span></div><p style="font-size:13px">${pak ? "Sold and delivered within Pakistan only; delivery Rs 280 anywhere in Pakistan. No online payment — order confirmed on WhatsApp." : "Onward cargo charges outside the UAE are not included and are paid separately to your cargo agent."}</p>`;
   }
 
   function placeOrder(e){
@@ -89,12 +107,11 @@
     const cart = getCart();
     if (!cart.length) return;
     const data = Object.fromEntries(new FormData(e.target).entries());
-    data.method = method;
-    data.total = money(cartSubtotal() + (cartSubtotal()>=99?0:14));
-    data.items = cart.length;
-    console.log("ORDER:", data);
-    localStorage.removeItem("nl_cart");
-    location.href = "thankyou.html?m=" + encodeURIComponent(method);
+    if (cartHasMixedPak()){toast("Pakistan Only items can't be combined with other products. Please order them separately.");return;}
+    if (cartHasPakOnly() && data.country!=="Pakistan"){toast("Pakistan Only items can only be delivered within Pakistan. Please select Pakistan as the country.");return;}
+    if (cart.some(i=>i.mode==="wholesale" && i.qty<(PRODUCTS.find(p=>p.id===i.id)?.minWholesale||STORE.wholesaleMin))){toast("Wholesale orders require at least 10 pieces per item");return;}
+    const details=`\n\nCustomer details\nName: ${data.name}\nEmail: ${data.email}\nPhone: ${data.phone}\nUAE address or cargo agent: ${data.addr}, ${data.city}, ${data.state || ""}, ${data.zip || ""}\nDestination country: ${data.country}`;
+    location.href=STORE.waLink()+"?text="+waOrderText()+encodeURIComponent(details);
   }
   drawSummary();
 </script>

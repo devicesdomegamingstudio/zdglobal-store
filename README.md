@@ -1,4 +1,4 @@
-# NORTHLOOM — Store README (for the owner)
+# ZD Global — Store README (for the owner)
 
 A static, animated e-commerce site. No backend needed — orders go via **WhatsApp**.
 
@@ -16,7 +16,7 @@ A static, animated e-commerce site. No backend needed — orders go via **WhatsA
 1. **Products:** open `js/data.js`. Each product has `price` (retail) and `wholesale` (bulk). Add new items by copying a block. For **Caps / Jewelry / Makeup**, just add products with `group:"Caps"` etc.
 2. **Real images:** replace the emoji (`image:"👕"`) with `image:"assets/tshirt1.jpg"` and put files in `/assets`. Update `frames:[...]` (array of 360° photo URLs) and `video:"assets/clip.mp4"` for model clips.
 3. **WhatsApp number:** in `js/data.js` set `whatsapp:"92300XXXXXXX"` (digits only, with country code).
-4. **Brand name:** change `STORE.name` and the logo text in `js/main.js` (`NORTH<span>LOOM</span>`).
+4. **Brand name:** change `STORE.name` in `js/data.js`; the animated logo is rendered in `js/main.js`.
 
 ## Make it live (hosting)
 - Easiest: drag the `store/` folder to **Netlify Drop** (free) or **GitHub Pages**.
