@@ -33,7 +33,7 @@
 <header class="site"><div id="siteHeader"></div></header>
 <section><div class="container" id="pd"></div></section>
 <footer class="site"><div id="siteFooter"></div></footer>
-<script src="js/data.js?v=42"></script><script src="js/main.js?v=17"></script>
+<script src="js/data.js?v=43"></script><script src="js/main.js?v=17"></script>
 <script>
   const id=new URLSearchParams(location.search).get("id");
   const p=PRODUCTS.find(x=>x.id===id)||PRODUCTS[0];
@@ -68,9 +68,9 @@
       <div class="pd">
         <div>
           <div class="viewer ${!p.video && ((frames.length || (p.image && (p.image.includes("/") || p.image.startsWith("http"))))) ? "has-zoom" : ""}" id="viewer">${viewer}
-            ${frames.length?`<div class="hint">🖱️ Drag to view · ${frames.length} frames</div>`:`<div class="hint">${mainImage?"AI model illustration":"Product photo"}</div>`}
+            ${frames.length?`<div class="hint">🖱️ Drag to rotate · Approximate AI 360°</div>`:`<div class="hint">${mainImage?"AI model illustration":"Product photo"}</div>`}
           </div>
-          ${frames.length?'<p style="color:var(--muted);font-size:13px">Drag left or right to view front, side and back frames. Approximate AI frames, not a continuous 360° spin.</p>':''}
+          ${frames.length?'<p style="color:var(--muted);font-size:13px">Drag left or right to rotate through front, side, back and opposite side. Approximate AI 360° frames, not a verified physical spin.</p>':''}
           ${!p.video && (frames.length || (p.image && (p.image.includes("/") || p.image.startsWith("http"))))?`<button type="button" class="zoom-toggle" id="zoomToggle" aria-pressed="false">🔍 Zoom image</button><p class="zoom-help">Move your cursor over the image to zoom. On touch screens, use the zoom button.</p>`:""}
           ${p.originalImage?`<div style="margin-top:20px"><strong>Enhanced product photo</strong><img src="${p.image}" alt="Straightened product photo" style="display:block;width:100%;border-radius:12px;margin-top:8px"></div><p style="font-size:13px">${p.photoNote||"Lightly enhanced photo."} <a href="${p.originalImage}" target="_blank" rel="noopener">View original photo ↗</a></p>`:""}
           ${p.imageEdited?'<p style="color:var(--muted);font-size:13px">AI-enhanced image; see the original front photo below for the most accurate details.</p>':''}
