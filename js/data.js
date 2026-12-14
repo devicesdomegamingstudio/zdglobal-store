@@ -288,7 +288,7 @@ const PRODUCTS = [
     oldPrice:null, rating:null, reviews:0, badge:"Pakistan Only",
     colors:["Brown"], sizes:["S","M","L","XL","XXL"],
     desc:"Men's fleece hoodie (basic & fashion styles) with embroidered front graphic and kangaroo pocket. Fresh condition — brand new. 280 GSM heavyweight fleece, regular fit. Sold in Pakistan and shipped only within Pakistan — delivery Rs 280 anywhere in Pakistan. Confirm size and availability on WhatsApp before ordering.",
-    image:"assets/img/pakistan-only/pakistan-hoodie-ski-brown.jpg", imageBg:"#ececea",
+    image:"assets/img/pakistan-only/natural/pakistan-hoodie-ski-brown-natural.jpg", originalImage:"assets/img/pakistan-only/pakistan-hoodie-ski-brown.jpg", photoNote:"Sleeve drape lightly edited for a natural catalog look; the product itself is unchanged. See the original for accuracy.", imageBg:"#ececea",
     frames:[], video:""
   },
   {
@@ -297,7 +297,7 @@ const PRODUCTS = [
     oldPrice:null, rating:null, reviews:0, badge:"Pakistan Only",
     colors:["Sage green"], sizes:["S","M","L","XL","XXL"],
     desc:"Men's fleece hoodie (basic & fashion styles) with embroidered front graphic and kangaroo pocket. Fresh condition — brand new. 280 GSM heavyweight fleece, regular fit. Sold in Pakistan and shipped only within Pakistan — delivery Rs 280 anywhere in Pakistan. Confirm size and availability on WhatsApp before ordering.",
-    image:"assets/img/pakistan-only/pakistan-hoodie-lakelife-sage.jpg", imageBg:"#e8ebe6",
+    image:"assets/img/pakistan-only/natural/pakistan-hoodie-lakelife-sage-natural.jpg", originalImage:"assets/img/pakistan-only/pakistan-hoodie-lakelife-sage.jpg", photoNote:"Sleeve drape lightly edited for a natural catalog look; the product itself is unchanged. See the original for accuracy.", imageBg:"#e8ebe6",
     frames:[], video:""
   },
   {
@@ -306,7 +306,7 @@ const PRODUCTS = [
     oldPrice:null, rating:null, reviews:0, badge:"Pakistan Only",
     colors:["Olive green"], sizes:["S","M","L","XL","XXL"],
     desc:"Men's fleece hoodie (basic & fashion styles) with embroidered front graphic and kangaroo pocket. Fresh condition — brand new. 280 GSM heavyweight fleece, regular fit. Sold in Pakistan and shipped only within Pakistan — delivery Rs 280 anywhere in Pakistan. Confirm size and availability on WhatsApp before ordering.",
-    image:"assets/img/pakistan-only/pakistan-hoodie-lakelife-olive.jpg", imageBg:"#e6e8e3",
+    image:"assets/img/pakistan-only/natural/pakistan-hoodie-lakelife-olive-natural.jpg", originalImage:"assets/img/pakistan-only/pakistan-hoodie-lakelife-olive.jpg", photoNote:"Sleeve drape lightly edited for a natural catalog look; the product itself is unchanged. See the original for accuracy.", imageBg:"#e6e8e3",
     frames:[], video:""
   },
   {
@@ -315,7 +315,7 @@ const PRODUCTS = [
     oldPrice:null, rating:null, reviews:0, badge:"Pakistan Only",
     colors:["Dusty pink"], sizes:["S","M","L","XL","XXL"],
     desc:"Men's fleece hoodie (basic & fashion styles) with embroidered front graphic and kangaroo pocket. Fresh condition — brand new. 280 GSM heavyweight fleece, regular fit. Sold in Pakistan and shipped only within Pakistan — delivery Rs 280 anywhere in Pakistan. Confirm size and availability on WhatsApp before ordering.",
-    image:"assets/img/pakistan-only/pakistan-hoodie-northern-neck-pink.jpg", imageBg:"#ede7e6",
+    image:"assets/img/pakistan-only/natural/pakistan-hoodie-northern-neck-pink-natural.jpg", originalImage:"assets/img/pakistan-only/pakistan-hoodie-northern-neck-pink.jpg", photoNote:"Sleeve drape lightly edited for a natural catalog look; the product itself is unchanged. See the original for accuracy.", imageBg:"#ede7e6",
     frames:[], video:""
   },
   {
@@ -324,7 +324,7 @@ const PRODUCTS = [
     oldPrice:null, rating:null, reviews:0, badge:"Pakistan Only",
     colors:["Light blue"], sizes:["S","M","L","XL","XXL"],
     desc:"Men's fleece hoodie (basic & fashion styles) with printed octopus graphic and kangaroo pocket. Fresh condition — brand new. 280 GSM heavyweight fleece, regular fit. Sold in Pakistan and shipped only within Pakistan — delivery Rs 280 anywhere in Pakistan. Confirm size and availability on WhatsApp before ordering.",
-    image:"assets/img/pakistan-only/pakistan-hoodie-hilton-head-blue.jpg", imageBg:"#e9edf1",
+    image:"assets/img/pakistan-only/natural/pakistan-hoodie-hilton-head-blue-natural.jpg", originalImage:"assets/img/pakistan-only/pakistan-hoodie-hilton-head-blue.jpg", photoNote:"Sleeve drape lightly edited for a natural catalog look; the product itself is unchanged. See the original for accuracy.", imageBg:"#e9edf1",
     frames:[], video:""
   },
   {
@@ -333,7 +333,7 @@ const PRODUCTS = [
     oldPrice:null, rating:null, reviews:0, badge:"Pakistan Only",
     colors:["Beige"], sizes:["S","M","L","XL","XXL"],
     desc:"Men's fleece hoodie (basic & fashion styles) with chenille front lettering and kangaroo pocket. Fresh condition — brand new. 280 GSM heavyweight fleece, regular fit. Sold in Pakistan and shipped only within Pakistan — delivery Rs 280 anywhere in Pakistan. Confirm size and availability on WhatsApp before ordering.",
-    image:"assets/img/pakistan-only/pakistan-hoodie-tahoe-love-beige.jpg", imageBg:"#efede9",
+    image:"assets/img/pakistan-only/natural/pakistan-hoodie-tahoe-love-beige-natural.jpg", originalImage:"assets/img/pakistan-only/pakistan-hoodie-tahoe-love-beige.jpg", photoNote:"Sleeve drape lightly edited for a natural catalog look; the product itself is unchanged. See the original for accuracy.", imageBg:"#efede9",
     frames:[], video:""
   }
 ];
