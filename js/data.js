@@ -377,11 +377,11 @@ video:""
     name:"Rhinestone Scatter Fleece Hoodie — Heather Grey", price:5.392086330935252, wholesale:null, minWholesale:0, pakistanOnly:true,
     oldPrice:11.510791366906474, rating:null, reviews:0, badge:"Pakistan Only",
     colors:["Heather Grey"], sizes:["S","M","L","XL","XXL"],
-    desc:"Men's heather-grey marled oversized pullover hoodie with a hand-finished scatter of silver rhinestones across the chest, mid-torso and kangaroo pocket — and down ONE sleeve only; the other sleeve is 100% plain. Back carries a rhinestone scatter across the upper back. Sold in Pakistan and shipped only within Pakistan — delivery Rs 280 anywhere in Pakistan. Confirm size and availability on WhatsApp before ordering. Model images are AI illustrations; see the real photos in the gallery.",
-    image:"assets/img/rhinestone-hoodie/front.jpeg", cardImage:"assets/img/rhinestone-hoodie/female-ai.jpg", mainImage:"assets/img/rhinestone-hoodie/female-ai.jpg", aiModel:"assets/img/rhinestone-hoodie/male-ai.jpg", imageBg:"#eceae4",
-    aiViews:[{label:"Front · AI male model",src:"assets/img/rhinestone-hoodie/male-ai.jpg"},{label:"Front · AI female model",src:"assets/img/rhinestone-hoodie/female-ai.jpg"}], frames:[], video:"",
+    desc:"Men's heather-grey marled oversized pullover hoodie with a hand-finished scatter of silver rhinestones across the chest, mid-torso and kangaroo pocket — and down ONE sleeve only; the other sleeve is 100% plain. Back carries a rhinestone scatter across the upper back. Sold in Pakistan and shipped only within Pakistan — delivery Rs 280 anywhere in Pakistan. Confirm size and availability on WhatsApp before ordering. Real photos of the actual stock are in the gallery.",
+    image:"assets/img/rhinestone-hoodie/front.jpeg", cardImage:"assets/img/rhinestone-hoodie/front.jpeg", mainImage:"assets/img/rhinestone-hoodie/front.jpeg", imageBg:"#eceae4",
+    frames:[], video:"",
     gallery:[{src:"assets/img/rhinestone-hoodie/front.jpeg",label:"Front · real photo",original:"assets/img/rhinestone-hoodie/front.jpeg"},{src:"assets/img/rhinestone-hoodie/back.jpeg",label:"Back · real photo",original:"assets/img/rhinestone-hoodie/back.jpeg"},{src:"assets/img/rhinestone-hoodie/detail.jpeg",label:"Rhinestone detail · real photo",original:"assets/img/rhinestone-hoodie/detail.jpeg"}],
-    originalImage:"assets/img/rhinestone-hoodie/detail.jpeg", photoNote:"Model views are AI illustrations; rhinestone layout may differ slightly. See the original photos for accuracy.",
+    originalImage:"assets/img/rhinestone-hoodie/detail.jpeg", photoNote:"Real photos of the actual stock.",
     galleryNote:"Real photos of the actual stock — one-sleeve rhinestone layout exactly as shown. Confirm on WhatsApp.", galleryOriginalLabel:"View original photos ↗"
   },
   {
@@ -389,11 +389,11 @@ video:""
     name:"“LA DOLCE VITA” Pink Sweatshirt", price:5.392086330935252, wholesale:null, minWholesale:0, pakistanOnly:true,
     oldPrice:11.510791366906474, rating:null, reviews:0, badge:"Pakistan Only",
     colors:["Pink"], sizes:["S","M","L","XL","XXL"],
-    desc:"Unisex soft-pink oversized crewneck sweatshirt. Front: cream print — “It is what it is” above a four-panel fruit and daisy illustration with “LA DOLCE VITA” brush script. Back: clean, with a small champagne-gold embroidered four-line text on the upper back. Sold in Pakistan and shipped only within Pakistan — delivery Rs 280 anywhere in Pakistan. Confirm size and availability on WhatsApp before ordering. Model images are AI illustrations; see the real photos in the gallery.",
-    image:"assets/img/la-dolce-vita-sweatshirt/front.jpeg", cardImage:"assets/img/la-dolce-vita-sweatshirt/female-ai.jpg", mainImage:"assets/img/la-dolce-vita-sweatshirt/female-ai.jpg", aiModel:"assets/img/la-dolce-vita-sweatshirt/male-ai.jpg", imageBg:"#f7e3e7",
-    aiViews:[{label:"Front · AI male model",src:"assets/img/la-dolce-vita-sweatshirt/male-ai.jpg"},{label:"Front · AI female model",src:"assets/img/la-dolce-vita-sweatshirt/female-ai.jpg"}], frames:[], video:"",
+    desc:"Unisex soft-pink oversized crewneck sweatshirt. Front: cream print — “It is what it is” above a four-panel fruit and daisy illustration with “LA DOLCE VITA” brush script. Back: clean, with a small champagne-gold embroidered four-line text on the upper back. Sold in Pakistan and shipped only within Pakistan — delivery Rs 280 anywhere in Pakistan. Confirm size and availability on WhatsApp before ordering. Real photos of the actual stock are in the gallery.",
+    image:"assets/img/la-dolce-vita-sweatshirt/front.jpeg", cardImage:"assets/img/la-dolce-vita-sweatshirt/front.jpeg", mainImage:"assets/img/la-dolce-vita-sweatshirt/front.jpeg", imageBg:"#f7e3e7",
+    frames:[], video:"",
     gallery:[{src:"assets/img/la-dolce-vita-sweatshirt/front.jpeg",label:"Front · real photo",original:"assets/img/la-dolce-vita-sweatshirt/front.jpeg"},{src:"assets/img/la-dolce-vita-sweatshirt/back.jpeg",label:"Back · real photo",original:"assets/img/la-dolce-vita-sweatshirt/back.jpeg"},{src:"assets/img/la-dolce-vita-sweatshirt/back-detail.jpeg",label:"Back embroidery · real photo",original:"assets/img/la-dolce-vita-sweatshirt/back-detail.jpeg"}],
-    originalImage:"assets/img/la-dolce-vita-sweatshirt/front.jpeg", photoNote:"Model views are AI illustrations; print details may differ. See the original photos for accuracy.",
+    originalImage:"assets/img/la-dolce-vita-sweatshirt/front.jpeg", photoNote:"Real photos of the actual stock.",
     galleryNote:"Real photos of the actual stock — front print exactly as shown. Confirm on WhatsApp.", galleryOriginalLabel:"View original photos ↗"
   }
 ];
