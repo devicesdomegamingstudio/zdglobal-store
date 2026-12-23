@@ -1,11 +1,34 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (gtm.js) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5S2FQGKR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shop — NORTHLOOM</title>
+<meta name="google-site-verification" content="uKUKTvuesNzXdoMh7j5mKC8y9LazRNlz3-3pFf7dWhU">
+<meta name="description" content="Browse ZD Global’s wholesale and retail catalogue: polo T-shirts, unisex hoodies, relaxed drawstring trousers, baby boys’ T-shirts, custom digital print and logo designs and more — with AED prices and WhatsApp ordering.">
+<meta name="theme-color" content="#291253">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="canonical" href="https://zd-global-store.vercel.app/products.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZD Global">
+<meta property="og:title" content="Shop Clothing — ZD Global">
+<meta property="og:description" content="Browse ZD Global’s wholesale and retail catalogue: polo T-shirts, unisex hoodies, relaxed drawstring trousers, baby boys’ T-shirts, custom digital print and logo designs and more — with AED prices and WhatsApp ordering.">
+<meta property="og:url" content="https://zd-global-store.vercel.app/products.html">
+<meta property="og:image" content="https://zd-global-store.vercel.app/assets/img/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shop Clothing — ZD Global">
+<meta name="twitter:description" content="Browse ZD Global’s wholesale and retail catalogue: polo T-shirts, unisex hoodies, relaxed drawstring trousers, baby boys’ T-shirts, custom digital print and logo designs and more — with AED prices and WhatsApp ordering.">
+<meta name="twitter:image" content="https://zd-global-store.vercel.app/assets/img/og-cover.jpg">
+<title>Shop — ZD Global</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=17">
+<style>.ai-card-label{position:absolute;right:8px;bottom:8px;background:rgba(255,255,255,.94);color:#333;border-radius:4px;padding:4px 6px;font-size:10px;font-weight:600;line-height:1.2}.shop-layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:30px}.shop-layout .grid{grid-template-columns:repeat(3,minmax(0,1fr))}.category-sidebar{background:#f4eeff;padding:20px;border-radius:16px;align-self:start}.category-sidebar h3{font-size:17px;margin:0}.category-sidebar p{font-size:12px;color:#6b7280}.category-side-button{width:100%;border:0;background:transparent;text-align:left;padding:11px 8px;display:flex;justify-content:space-between;gap:10px;font-family:inherit;font-size:13px;font-weight:600;cursor:pointer;border-bottom:1px solid #ddd4ec}.category-side-button span:last-child{font-size:10px;color:#756b83}.category-side-button:hover,.category-side-button.selected{background:#ff2e63;color:white;border-radius:8px}.category-side-button.selected span:last-child,.category-side-button:hover span:last-child{color:white}.category-current{font-size:12px;font-weight:800;color:#8b2fe6}.category-empty{grid-column:1/-1;background:#fff4d1;border-radius:16px;padding:35px}.category-empty span{font-size:35px;color:#ff2e63}.category-empty h3{margin:10px 0}@media(max-width:900px){.shop-layout .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.shop-layout{grid-template-columns:210px minmax(0,1fr);gap:16px}}@media(max-width:600px){.shop-layout{grid-template-columns:minmax(0,1fr)}.shop-layout>*,.category-sidebar{min-width:0;max-width:100%}.category-sidebar{padding:14px}.category-sidebar #categorySidebar{display:flex;gap:8px;overflow-x:auto}.category-side-button{min-width:max-content;width:auto;border:1px solid #ddd4ec;border-radius:8px;gap:8px}.shop-layout .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.shop-layout .card-body{padding:12px}.shop-layout .thumb{height:180px}}@media(max-width:360px){.shop-layout .grid{grid-template-columns:1fr}}</style>
 </head>
 <body>
 <header class="site"><div id="siteHeader"></div></header>
@@ -13,34 +36,41 @@
 <section>
   <div class="container">
     <div class="sec-head"><div><h2>All Products</h2><p>Retail & wholesale · prices in your currency</p></div></div>
-    <div class="filters" id="filters"></div>
-    <div class="grid" id="grid"></div>
+    <div class="sale-note">✳ <strong>BIG SALE — UP TO 60% OFF</strong> · Pakistan Only hoodies &amp; sweatshirt were <s>Rs 3,200</s>, now <strong>Rs 1,499</strong> · 🇵🇰 <strong>Pakistan only — Rs 280 delivery anywhere in Pakistan</strong> · Sizes S–XXL · while stocks last. <a href="products.html?category=pakistan-only" style="color:var(--brand);font-weight:700">Shop the Pakistan Only collection ↗</a></div>
+    <div class="shop-layout"><aside class="category-sidebar" aria-label="Product categories"><h3>SHOP BY CATEGORY ✳</h3><p>Explore the collection</p><div id="categorySidebar"></div></aside><div><div class="filters" id="filters"></div><h3 id="categoryTitle">All products</h3><div class="grid" id="grid"></div></div></div>
   </div>
 </section>
 
 <footer class="site"><div id="siteFooter"></div></footer>
-<script src="js/data.js"></script><script src="js/main.js"></script>
+<script src="js/data.js?v=44"></script><script src="js/main.js?v=18"></script>
 <script>
-  const cats=["All",...new Set(PRODUCTS.map(p=>p.category))];
-  let active="All";
-  document.getElementById("filters").innerHTML=cats.map(c=>`<button class="chip ${c==="All"?"active":""}" onclick="setCat('${c}')">${c}</button>`).join("");
-  function setCat(c){active=c;document.querySelectorAll(".chip").forEach(b=>b.classList.toggle("active",b.textContent===c));render();}
+  const requested = new URLSearchParams(location.search).get("category");
+  let active = SHOP_CATEGORIES.some(c => c.id === requested) ? requested : "all";
+  const sidebar = document.getElementById("categorySidebar");
+  function setCat(c){active=c; render();}
+  function renderNavigation(){
+    const categories=[{id:"all",name:"All Products"},...SHOP_CATEGORIES];
+    sidebar.innerHTML=categories.map(c=>`<button type="button" class="category-side-button ${c.id===active?'selected':''}" data-category="${c.id}" aria-pressed="${c.id===active}"><span>${c.name}</span><span>${c.id==='all' || PRODUCTS.some(p=>(p.shopCategories||[]).includes(c.id))?'↗':'Soon'}</span></button>`).join('');
+    sidebar.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>setCat(b.dataset.category)));
+    document.getElementById('filters').innerHTML=`<span class="category-current">${active==='all'?'ALL PRODUCTS':SHOP_CATEGORIES.find(c=>c.id===active).name}</span>`;
+    document.getElementById('categoryTitle').textContent=active==='all'?'All products':SHOP_CATEGORIES.find(c=>c.id===active).name;
+  }
   function render(){
-    const list=active==="All"?PRODUCTS:PRODUCTS.filter(p=>p.category===active);
-    document.getElementById("grid").innerHTML=list.map(p=>`
-      <div class="card" id="${p.category.toLowerCase()}">
-        <div class="thumb" style="background:${p.imageBg}">${p.badge?`<span class="badge">${p.badge}</span>`:""}${thumbInner(p)}</div>
+    renderNavigation();
+    const list=active==="all"?PRODUCTS:PRODUCTS.filter(p=>(p.shopCategories||[]).includes(active));
+    document.getElementById("grid").innerHTML=list.length ? list.map(p=>`
+      <div class="card">
+        <div class="thumb" style="background:${p.imageBg}">${p.badge?`<span class="badge">${p.badge}</span>`:""}${thumbInner(p.cardImage?{...p,image:p.cardImage}:p)}${p.cardImage?'<span class="ai-card-label">AI model illustration</span>':""}</div>
         <div class="card-body">
           <div class="card-cat">${p.category}</div>
           <div class="card-name">${p.name}</div>
-          <div class="rating">★ ${p.rating} <small>(${p.reviews})</small></div>
-          <div class="price">${money(p.price)}${p.oldPrice?`<s>${money(p.oldPrice)}</s>`:""}<span class="ws">Wholesale from ${moneyWS(p.wholesale)}</span></div>
+          ${p.rating?`<div class="rating">★ ${p.rating} <small>(${p.reviews})</small></div>`:""}
+          <div class="price">${p.pakistanOnly?mPKR(p.price):money(p.price)}${p.oldPrice?`<s>${p.pakistanOnly?mPKR(p.oldPrice):money(p.oldPrice)}</s>`:""}${p.wholesale?`<span class="ws">Wholesale from ${moneyWS(p.wholesale)}</span>`:`<span class="ws">${p.pakistanOnly?"Pakistan Only · Rs 280 delivery":"Retail only"}</span>`}</div>
           <a class="btn" href="product.html?id=${p.id}">View product</a>
         </div>
-      </div>`).join("");
+      </div>`).join("") : `<div class="category-empty"><span>✳</span><h3>COMING SOON</h3><p>We’re adding products to this category. Check back soon!</p><button type="button" class="btn" onclick="setCat('all')">Browse all products</button></div>`;
   }
   render();
-  window.addEventListener("DOMContentLoaded",()=>{const h=(location.hash||"").replace("#","");if(h&&cats.map(c=>c.toLowerCase()).includes(h))setCat(cats.find(c=>c.toLowerCase()===h));});
 </script>
 </body>
 </html>

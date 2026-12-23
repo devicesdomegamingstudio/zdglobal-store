@@ -1,47 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (gtm.js) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5S2FQGKR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Product — NORTHLOOM</title>
+<meta name="google-site-verification" content="uKUKTvuesNzXdoMh7j5mKC8y9LazRNlz3-3pFf7dWhU">
+<meta name="description" content="ZD Global product: retail and wholesale prices in AED, colours and sizes, AI-ironed photos and AI model estimates, WhatsApp ordering. UAE delivery 30 AED.">
+<meta name="theme-color" content="#291253">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZD Global">
+<meta property="og:title" content="Product — ZD Global">
+<meta property="og:description" content="ZD Global product: retail and wholesale prices in AED, colours and sizes, AI-ironed photos and AI model estimates, WhatsApp ordering. UAE delivery 30 AED.">
+<meta property="og:url" content="https://zd-global-store.vercel.app/product.html">
+<meta property="og:image" content="https://zd-global-store.vercel.app/assets/img/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Product — ZD Global">
+<meta name="twitter:description" content="ZD Global product: retail and wholesale prices in AED, colours and sizes, AI-ironed photos and AI model estimates, WhatsApp ordering. UAE delivery 30 AED.">
+<meta name="twitter:image" content="https://zd-global-store.vercel.app/assets/img/og-cover.jpg">
+<title>Product — ZD Global</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=17">
+<style>.ai-views{margin-top:24px;padding:18px;background:#f5f0ff;border-radius:14px}.ai-views p{font-size:13px;color:#514a5d}.ai-view-buttons{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.ai-view-buttons button{border:2px solid #291253;background:white;border-radius:8px;padding:9px;cursor:pointer;font-weight:700}.ai-view-buttons button[aria-pressed="true"]{background:#291253;color:white}.ai-views img{width:100%;max-height:500px;object-fit:contain;background:#fff;border-radius:10px}.ai-view-drag{position:relative;cursor:grab;touch-action:pan-y;user-select:none}.ai-view-drag:active{cursor:grabbing}.ai-drag-hint{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);white-space:nowrap;background:#291253;color:white;border-radius:30px;padding:7px 12px;font-size:12px} .viewer.has-zoom{cursor:zoom-in}.viewer.has-zoom .spin{transform-origin:var(--zoom-x,50%) var(--zoom-y,50%);transition:transform .2s ease}.viewer.has-zoom.zoom-active .spin{transform:scale(2)}.zoom-toggle{margin-top:10px;padding:9px 13px;border:2px solid #291253;border-radius:8px;background:#fff;color:#291253;font-weight:700;cursor:pointer}.zoom-help{font-size:13px;color:#625d69;margin:8px 0}@media(prefers-reduced-motion:reduce){.viewer.has-zoom .spin{transition:none}}.product-gallery{margin:24px 0;padding:16px;background:#fff4df;border-radius:14px}.product-gallery p{font-size:13px;color:#514a5d}.gallery-buttons{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.gallery-buttons button{padding:4px;background:white;border:1px solid #ddd;border-radius:8px;cursor:pointer;font-size:11px}.gallery-buttons img{width:100%;aspect-ratio:1;object-fit:cover}.gallery-buttons span{display:block;padding:4px}.product-gallery a{display:inline-block;margin-top:12px;font-weight:700;text-decoration:underline;font-size:13px}@media(max-width:480px){.gallery-buttons{grid-template-columns:repeat(2,1fr)}}</style>
 </head>
 <body>
 <header class="site"><div id="siteHeader"></div></header>
 <section><div class="container" id="pd"></div></section>
 <footer class="site"><div id="siteFooter"></div></footer>
-<script src="js/data.js"></script><script src="js/main.js"></script>
+<script src="js/data.js?v=44"></script><script src="js/main.js?v=18"></script>
 <script>
   const id=new URLSearchParams(location.search).get("id");
   const p=PRODUCTS.find(x=>x.id===id)||PRODUCTS[0];
+  document.title=p.name+" — ZD Global";
+  const _md=document.querySelector('meta[name="description"]');if(_md)_md.setAttribute("content",(p.desc||p.name)+(p.pakistanOnly?" Sold in Pakistan only — delivery Rs 280 anywhere in Pakistan.":" UAE delivery 30 AED."));
+  if(id){const _c=document.createElement("link");_c.rel="canonical";_c.href="https://zd-global-store.vercel.app/product.html?id="+encodeURIComponent(id);document.head.appendChild(_c);
+    const _og=document.querySelector('meta[property="og:url"]');if(_og)_og.setAttribute("content",_c.href);
+    const _ogt=document.querySelector('meta[property="og:title"]');if(_ogt)_ogt.setAttribute("content",p.name+" — ZD Global");
+    const _ogd=document.querySelector('meta[property="og:description"]');if(_ogd)_ogd.setAttribute("content",p.desc||p.name);}
+  try{
+    const imgUrl=(p.cardImage||p.image||"").startsWith("http")?(p.cardImage||p.image):new URL(p.cardImage||p.image||"assets/img/og-cover.jpg",location.href).href;
+    const ld={"@context":"https://schema.org","@type":"Product",name:p.name,description:(p.desc||p.name),image:imgUrl,brand:{"@type":"Brand",name:(p.brandNote||"ZD Global")},offers:p.pakistanOnly?{"@type":"Offer",priceCurrency:"PKR",price:"1499",availability:"https://schema.org/InStock",url:location.href}:{"@type":"Offer",priceCurrency:"AED",price:String(Math.round(p.price*3.67)),availability:"https://schema.org/InStock",url:location.href}};
+    const _s=document.createElement("script");_s.type="application/ld+json";_s.textContent=JSON.stringify(ld);document.head.appendChild(_s);
+  }catch(e){}
   let sel={size:p.sizes[1]||p.sizes[0],color:p.colors[0],qty:1,mode:"retail"};
-  window._FRAMES_=p.frames||[];
+  const pak=!!p.pakistanOnly;
+  const fmt=pak?mPKR:money;
+  window._FRAMES_=[];
   function priceNow(){return sel.mode==="wholesale"?p.wholesale:p.price;}
   function draw(){
     const unit=priceNow();
+    if(p.aiViewsByColor) p.aiViews=p.aiViewsByColor[sel.color];
+    const frames=(p.framesByColor&&p.framesByColor[sel.color])||p.frames||[];
+    window._FRAMES_=frames;
+    const mainImage=p.mainImages?.[sel.color]||p.mainImage||p.cardImage||p.aiModel;
     const viewer = p.video
       ? `<video src="${p.video}" autoplay muted loop playsinline></video>`
-      : (p.frames&&p.frames.length
-          ? `<div class="spin" style="width:100%;height:100%;background:${p.imageBg} center/cover no-repeat;background-image:url(${p.frames[0]})"></div>`
-          : `<div class="spin" style="display:grid;place-items:center;width:100%;height:100%;background:${p.imageBg}">${thumbInner(p)}</div>`);
+      : (frames.length
+          ? `<div class="spin" style="width:100%;height:100%;background:${p.imageBg} center/cover no-repeat;background-image:url(${frames[0]})"></div>`
+          : `<div class="spin" style="display:grid;place-items:center;width:100%;height:100%;background:${p.imageBg}">${thumbInner(mainImage?{...p,image:mainImage}:p)}</div>`);
     document.getElementById("pd").innerHTML=`
       <div class="pd">
         <div>
-          <div class="viewer" id="viewer">${viewer}
-            <div class="hint">🖱️ Drag to rotate (360°) ${p.frames&&p.frames.length?("· "+p.frames.length+" frames"):"(demo)"}</div>
+          <div class="viewer ${!p.video && ((frames.length || (p.image && (p.image.includes("/") || p.image.startsWith("http"))))) ? "has-zoom" : ""}" id="viewer">${viewer}
+            ${frames.length?`<div class="hint">🖱️ Drag to rotate · Approximate AI 360°</div>`:`<div class="hint">${mainImage?"AI model illustration":"Product photo"}</div>`}
           </div>
-          ${p.frames&&p.frames.length?'<p style="color:var(--muted);font-size:13px">Real 360° frames loaded — drag the image to spin it.</p>':''}
+          ${frames.length?'<p style="color:var(--muted);font-size:13px">Drag left or right to rotate through front, side, back and opposite side. Approximate AI 360° frames, not a verified physical spin.</p>':''}
+          ${!p.video && (frames.length || (p.image && (p.image.includes("/") || p.image.startsWith("http"))))?`<button type="button" class="zoom-toggle" id="zoomToggle" aria-pressed="false">🔍 Zoom image</button><p class="zoom-help">Move your cursor over the image to zoom. On touch screens, use the zoom button.</p>`:""}
+          ${p.originalImage?`<div style="margin-top:20px"><strong>Enhanced product photo</strong><img src="${p.image}" alt="Straightened product photo" style="display:block;width:100%;border-radius:12px;margin-top:8px"></div><p style="font-size:13px">${p.photoNote||"Lightly enhanced photo."} <a href="${p.originalImage}" target="_blank" rel="noopener">View original photo ↗</a></p>`:""}
+          ${p.imageEdited?'<p style="color:var(--muted);font-size:13px">AI-enhanced image; see the original front photo below for the most accurate details.</p>':''}
+          ${p.aiViews?`<div class="ai-views"><strong>Explore the product</strong><p>Side and back: AI-generated estimates, not verified views. See the front label for its source. Colours, patterns and details may differ.</p><div class="ai-view-buttons">${p.aiViews.map((view,i)=>`<button type="button" onclick="showAiView(${i})" aria-pressed="${i===0}">${view.label}</button>`).join("")}</div><div id="aiViewDrag" class="ai-view-drag" aria-label="Drag left or right to change product view"><img id="aiViewImage" draggable="false" src="${p.aiViews[0].src}" alt="${p.aiViews[0].label}"><span class="ai-drag-hint">↔ Drag to explore views</span></div><p id="aiViewLabel">${p.aiViews[0].label}</p><p>Three separate views, not a continuous 360° spin. AI side and back are approximate.</p></div>`:""}
+          ${!p.aiViews && p.aiViewsByColor && p.missingViewsNote?`<p class="zoom-help">${p.missingViewsNote}</p>`:""}
+          ${p.gallery?`<div class="product-gallery"><strong>Available designs · select an image to zoom</strong><p>${p.galleryNote||"Photos have been lightly enhanced. Confirm the design and availability before ordering."}</p><div class="gallery-buttons">${mainImage?`<button type="button" onclick="showModelPhoto()"><img src="${mainImage}" alt="AI model illustration"><span>Model · AI illustration</span></button>`:""}${p.gallery.map((photo,i)=>`<button type="button" onclick="showGalleryPhoto(${i})"><img src="${photo.src}" alt="${photo.label}"><span>${photo.label}</span></button>`).join("")}</div><a id="galleryOriginal" href="${p.gallery[0].original}" target="_blank" rel="noopener">${p.galleryOriginalLabel||"View original photo ↗"}</a></div>`:""}
+          ${p.aiModel?`<div style="margin-top:22px"><strong>AI model visualization</strong><p style="font-size:13px;color:var(--muted)">Illustrative only: colors and details may differ. Please refer to the original product photo above.</p><img src="${p.aiModel}" alt="AI-generated model wearing an approximation of the product" style="width:100%;border-radius:12px"></div>`:""}
         </div>
         <div>
           <div class="card-cat">${p.category}</div>
           <h1>${p.name}</h1>
-          <div class="rating">★ ${p.rating} <small>(${p.reviews}) reviews</small></div>
-          <div class="price">${money(unit)} <span class="ws">${sel.mode==="wholesale"?`Bulk (min ${p.minWholesale} pcs)`:`Wholesale from ${moneyWS(p.wholesale)}`}</span></div>
+          ${p.rating?`<div class="rating">★ ${p.rating} <small>(${p.reviews}) reviews</small></div>`:""}
+          <div class="price">${fmt(unit)} ${p.oldPrice&&sel.mode==="retail"?`<s class="compare-at">${pak?mPKR(p.oldPrice):money(p.oldPrice)}</s><span class="save-pill">SAVE ${pak?mPKR(p.oldPrice-p.price):money(p.oldPrice-p.price)}</span>`:""} <span class="ws">${pak?"Sold in Pakistan only · Delivery Rs 280":(p.wholesale?(sel.mode==="wholesale"?`Bulk (min ${p.minWholesale} pcs)`:`Wholesale ${moneyWS(p.wholesale)}${p.minWholesale ? "" : " · quantity on request"}`):"Retail only")}</span></div>
           <p style="color:var(--muted)">${p.desc}</p>
           <div class="mode-toggle">
             <div class="opt ${sel.mode==='retail'?'active':''}" onclick="pick('mode','retail')">🛍️ Single / Retail</div>
-            <div class="opt ${sel.mode==='wholesale'?'active':''}" onclick="pick('mode','wholesale')">📦 Wholesale (min ${p.minWholesale})</div>
+            ${pak?"":(p.minWholesale?`<div class="opt ${sel.mode==='wholesale'?'active':''}" onclick="pick('mode','wholesale')">📦 Wholesale (min ${p.minWholesale})</div>`:`<a class="opt" href="${STORE.waLink()}?text=${encodeURIComponent("Hi, I would like a wholesale quote for "+p.name)}" target="_blank" rel="noopener">📦 Ask about wholesale</a>`)}
           </div>
           ${p.colorsImage?`<div style="margin:6px 0 6px"><div class="opt-label">Available colors (your real photos)</div><img src="${p.colorsImage}" style="width:100%;border-radius:12px;border:2px solid var(--ink)" alt="Available colors"></div>
           <p style="color:var(--muted);font-size:13px;margin:6px 0 14px">Don't see the exact shade? Just write the color you want in your WhatsApp order and we'll match it. 💬</p>`:""}
@@ -51,20 +97,40 @@
             <div class="qty"><button onclick="chg(-1)">−</button><input id="qty" value="${sel.qty}" readonly><button onclick="chg(1)">+</button></div>
             ${sel.mode==='wholesale'&&sel.qty<p.minWholesale?`<div style="color:var(--brand);font-size:13px;margin-top:6px">Min ${p.minWholesale} pcs for wholesale price</div>`:''}
           </div>
-          <button class="btn block" onclick="buyNow()">Add to cart — ${money(unit*sel.qty)}</button>
+          <button class="btn block" onclick="buyNow()">Add to cart — ${fmt(unit*sel.qty)}</button>
           <a class="btn ghost block" style="margin-top:10px" href="${STORE.waLink()}?text=${encodeURIComponent('Hi, I want to ask about: '+p.name)}" target="_blank">💬 Ask on WhatsApp</a>
           <div class="specs" style="border-top:1px solid var(--line);margin-top:22px;padding-top:18px;color:var(--muted);font-size:14px">
-            ✈️ Ships worldwide from Pakistan (5–12 days)<br>🔁 30-day returns &nbsp;|&nbsp; 💬 Custom printing & wholesale available
+            ${pak?'🚚 Sold and delivered <b>within Pakistan only</b> — delivery Rs 280 anywhere in Pakistan.<br>💬 Order confirmed on WhatsApp; we dispatch after confirmation.<br>💬 Ask us about availability and sizes':'🚚 UAE delivery: 30 AED, including delivery to your UAE cargo agent.<br>🌍 Outside UAE: your cargo agent arranges onward delivery; cargo charges are paid by you separately.<br>💬 Ask us about availability and wholesale'}
           </div>
         </div>
       </div>`;
     document.getElementById("colors").innerHTML=p.colors.map(c=>`<button class="opt ${c===sel.color?'active':''}" onclick="pick('color','${c}')">${c}</button>`).join("");
     document.getElementById("sizes").innerHTML=p.sizes.map(s=>`<button class="opt ${s===sel.size?'active':''}" onclick="pick('size','${s}')">${s}</button>`).join("");
     init360();
+    const zoomViewer=document.querySelector("#viewer.has-zoom");
+    const zoomButton=document.getElementById("zoomToggle");
+    if(zoomViewer && zoomButton){
+      let locked=false;
+      const position=e=>{const r=zoomViewer.getBoundingClientRect();zoomViewer.style.setProperty("--zoom-x",`${Math.max(0,Math.min(100,(e.clientX-r.left)/r.width*100))}%`);zoomViewer.style.setProperty("--zoom-y",`${Math.max(0,Math.min(100,(e.clientY-r.top)/r.height*100))}%`);};
+      zoomViewer.addEventListener("pointermove",e=>{if(e.pointerType==="mouse"){position(e);zoomViewer.classList.add("zoom-active");}else if(locked) position(e);});
+      zoomViewer.addEventListener("pointerleave",e=>{if(e.pointerType==="mouse"&&!locked)zoomViewer.classList.remove("zoom-active");});
+      zoomViewer.addEventListener("pointerdown",e=>{if(e.pointerType!=="mouse"&&locked)position(e);});
+      zoomButton.addEventListener("click",()=>{locked=!locked;zoomViewer.classList.toggle("zoom-active",locked);zoomButton.setAttribute("aria-pressed",String(locked));zoomButton.textContent=locked?"Close zoom":"🔍 Zoom image";});
+    }
+    const drag=document.getElementById("aiViewDrag");
+    if(drag){let startX=0, current=0, active=false;
+      drag.addEventListener("pointerdown",e=>{if(e.pointerType==="mouse"&&e.button!==0)return;active=true;startX=e.clientX;drag.setPointerCapture(e.pointerId);});
+      drag.addEventListener("pointermove",e=>{if(!active)return;const delta=e.clientX-startX;if(Math.abs(delta)>=45){const steps=Math.trunc(delta/45);current=(current-steps%p.aiViews.length+p.aiViews.length)%p.aiViews.length;startX+=steps*45;showAiView(current);}});
+      drag.addEventListener("pointerup",()=>{active=false;});drag.addEventListener("pointercancel",()=>{active=false;});
+      drag._setView=i=>{current=i;};
+    }
   }
+  function showModelPhoto(){const src=p.mainImages?.[sel.color]||p.mainImage||p.cardImage||p.aiModel;const img=document.querySelector("#viewer .spin img");if(img&&src){img.src=src;img.alt="AI model illustration";document.querySelector("#viewer .hint").textContent="AI model illustration";}document.getElementById("viewer").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"center"});}
+  function showGalleryPhoto(i){const photo=p.gallery[i];const img=document.querySelector("#viewer .spin img");if(img){img.src=photo.src;img.alt=photo.label;const hint=document.querySelector("#viewer .hint");if(hint)hint.textContent=photo.label;}document.getElementById("galleryOriginal").href=photo.original;document.getElementById("viewer").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"center"});}
+  function showAiView(i){const drag=document.getElementById("aiViewDrag");if(drag&&drag._setView)drag._setView(i);const view=p.aiViews[i];document.getElementById("aiViewImage").src=view.src;document.getElementById("aiViewImage").alt=view.label;document.getElementById("aiViewLabel").textContent=view.label;document.querySelectorAll(".ai-view-buttons button").forEach((b,n)=>b.setAttribute("aria-pressed",n===i));}
   function pick(k,v){if(k==='mode'&&v==='wholesale'&&sel.qty<p.minWholesale)sel.qty=p.minWholesale;sel[k]=v;draw();}
   function chg(d){sel.qty=Math.max(1,sel.qty+d);draw();}
-  function buyNow(){addToCart({id:p.id,name:p.name,price:priceNow(),image:p.image,imageBg:p.imageBg,size:sel.size,color:sel.color,qty:sel.qty,mode:sel.mode});location.href="cart.html";}
+  function buyNow(){if(sel.mode==="wholesale" && p.minWholesale && sel.qty<p.minWholesale){toast(`Minimum ${p.minWholesale} pieces for wholesale`);return;}addToCart({id:p.id,name:p.name,price:priceNow(),image:p.image,imageBg:p.imageBg,size:sel.size,color:sel.color,qty:sel.qty,mode:sel.mode});location.href="cart.html";}
   draw();
 </script>
 </body>
