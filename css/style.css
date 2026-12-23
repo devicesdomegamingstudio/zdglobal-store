@@ -317,16 +317,16 @@ a,button,select,input,textarea{touch-action:manipulation}
 .compare-at{color:var(--muted);font-weight:600;text-decoration:line-through;margin-left:2px}
 .save-pill{display:inline-block;background:var(--brand);color:#fff;font-size:12px;font-weight:800;letter-spacing:.4px;border-radius:999px;padding:3px 10px;margin-left:6px;vertical-align:middle;text-transform:uppercase}
 .pd .price .save-pill{font-size:13px}
-.sale-strip{display:block;background:#d9ff42;color:#24104e;border-bottom:3px solid #24104e;overflow:hidden;padding:7px 0;text-decoration:none;white-space:nowrap}
-.sale-strip:hover{background:#c8f044}
+.sale-strip{display:block;background:#24104e;color:#f6f1e7;border-bottom:3px solid #e32469;overflow:hidden;padding:7px 0;text-decoration:none;white-space:nowrap}
+.sale-strip:hover{background:#2e1758}
 .sale-strip-track{display:inline-flex;width:max-content;animation:sale-strip-run 22s linear infinite}
 .sale-strip-text{font-family:'Space Grotesk',sans-serif;font-weight:800;font-size:11px;letter-spacing:1.1px;padding-right:4px}
 .sale-strip-text s{opacity:.6}
 @keyframes sale-strip-run{to{transform:translateX(-50%)}}
 .foot-sale{margin:4px 0 12px}
-.foot-sale a{display:inline-block;background:#ff5b86;color:#24104e;font-size:11px;font-weight:800;letter-spacing:.4px;border:2px solid #d9ff42;border-radius:8px;padding:8px 12px;line-height:1.5}
-.foot-sale a:hover{background:#d9ff42}
-.sale-note{background:#fff8d6;border:2px solid #24104e;border-radius:12px;padding:12px 16px;font-size:13px;line-height:1.6;margin:0 0 18px}
+.foot-sale a{display:inline-block;background:#e32469;color:#fff;font-size:11px;font-weight:800;letter-spacing:.4px;border:2px solid #24104e;border-radius:8px;padding:8px 12px;line-height:1.5}
+.foot-sale a:hover{background:#24104e;color:#f6f1e7;border-color:#e32469}
+.sale-note{background:#f6f1e7;color:#241430;border:2px solid #24104e;border-radius:12px;padding:12px 16px;font-size:13px;line-height:1.6;margin:0 0 18px}
 .sale-note s{color:#a33}
 .sale-note strong{color:#c81e4d}
 @media(prefers-reduced-motion:reduce){.sale-strip-track{animation:none}}
