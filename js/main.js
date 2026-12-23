@@ -46,7 +46,7 @@ function toast(msg){let t=document.getElementById("toast");if(!t){t=document.cre
 /* ---------- Header / Footer ---------- */
 function injectHeader(){
   const el=document.getElementById("siteHeader");if(!el)return;
-  el.innerHTML=`<div class="container nav">
+  el.innerHTML=`<a class="sale-strip" href="products.html?category=pakistan-only" aria-label="Big sale — up to 60% off — shop the Pakistan Only collection"><span class="sale-strip-track"><span class="sale-strip-text">BIG SALE ✳ UP TO 60% OFF ✳ HOODIES &amp; SWEATSHIRT <s>Rs 3,200</s> → RS 1,499 ✳ 🇵🇰 PAKISTAN ONLY ✳ RS 280 DELIVERY ANYWHERE IN PAKISTAN ✳&nbsp;</span><span class="sale-strip-text" aria-hidden="true">BIG SALE ✳ UP TO 60% OFF ✳ HOODIES &amp; SWEATSHIRT <s>Rs 3,200</s> → RS 1,499 ✳ 🇵🇰 PAKISTAN ONLY ✳ RS 280 DELIVERY ANYWHERE IN PAKISTAN ✳&nbsp;</span></span></a><div class="container nav">
     <a href="index.html" class="logo brand-logo" aria-label="ZD Global home"><span class="brand-image"><svg class="brand-draw-symbol" viewBox="0 0 390 310" aria-hidden="true" focusable="false">
       <defs><mask id="brand-line-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="390" height="310">
         <path class="brand-trace trace-d" pathLength="1" d="M35 90 H285 C370 90 370 215 285 215 H30 M75 90 V215" />
@@ -80,6 +80,7 @@ function injectFooter(){
   el.innerHTML=`<div class="container"><div class="foot-grid">
     <div><div class="logo" style="color:#fff">ZD <span style="color:var(--brand)">GLOBAL</span></div>
       <p style="margin:12px 0;max-width:300px;font-size:14px">${STORE.tagline}. Based in the UAE, reaching wardrobes worldwide.</p>
+      <p class="foot-sale"><a href="products.html?category=pakistan-only">✳ BIG SALE — up to 60% off · sale items ship 🇵🇰 anywhere in Pakistan for Rs 280 ↗</a></p>
       <p class="footer-contact"><a class="footer-contact-link" href="mailto:${STORE.email}">Email: ${STORE.email}</a><br><a class="footer-contact-link" href="${STORE.waLink()}" target="_blank" rel="noopener">WhatsApp: +${STORE.whatsapp}</a><br><a class="footer-contact-link" href="https://wa.me/${STORE.whatsappSecond}" target="_blank" rel="noopener">WhatsApp: +${STORE.whatsappSecond}</a></p></div>
     <div><h4>Shop</h4><a href="products.html">All Products</a><a href="wholesale.html">Wholesale / Bulk</a><a href="products.html">T-Shirts</a><a href="products.html">Trousers</a></div>
     <div><h4>Partner</h4><a href="reseller.html">Sell With Us</a><a href="request.html">Request an Item</a><a href="about.html">Size Guide</a><a href="about.html">FAQ</a></div>

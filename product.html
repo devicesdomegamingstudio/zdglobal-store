@@ -26,14 +26,14 @@
 <title>Product — ZD Global</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=15">
+<link rel="stylesheet" href="css/style.css?v=17">
 <style>.ai-views{margin-top:24px;padding:18px;background:#f5f0ff;border-radius:14px}.ai-views p{font-size:13px;color:#514a5d}.ai-view-buttons{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.ai-view-buttons button{border:2px solid #291253;background:white;border-radius:8px;padding:9px;cursor:pointer;font-weight:700}.ai-view-buttons button[aria-pressed="true"]{background:#291253;color:white}.ai-views img{width:100%;max-height:500px;object-fit:contain;background:#fff;border-radius:10px}.ai-view-drag{position:relative;cursor:grab;touch-action:pan-y;user-select:none}.ai-view-drag:active{cursor:grabbing}.ai-drag-hint{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);white-space:nowrap;background:#291253;color:white;border-radius:30px;padding:7px 12px;font-size:12px} .viewer.has-zoom{cursor:zoom-in}.viewer.has-zoom .spin{transform-origin:var(--zoom-x,50%) var(--zoom-y,50%);transition:transform .2s ease}.viewer.has-zoom.zoom-active .spin{transform:scale(2)}.zoom-toggle{margin-top:10px;padding:9px 13px;border:2px solid #291253;border-radius:8px;background:#fff;color:#291253;font-weight:700;cursor:pointer}.zoom-help{font-size:13px;color:#625d69;margin:8px 0}@media(prefers-reduced-motion:reduce){.viewer.has-zoom .spin{transition:none}}.product-gallery{margin:24px 0;padding:16px;background:#fff4df;border-radius:14px}.product-gallery p{font-size:13px;color:#514a5d}.gallery-buttons{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.gallery-buttons button{padding:4px;background:white;border:1px solid #ddd;border-radius:8px;cursor:pointer;font-size:11px}.gallery-buttons img{width:100%;aspect-ratio:1;object-fit:cover}.gallery-buttons span{display:block;padding:4px}.product-gallery a{display:inline-block;margin-top:12px;font-weight:700;text-decoration:underline;font-size:13px}@media(max-width:480px){.gallery-buttons{grid-template-columns:repeat(2,1fr)}}</style>
 </head>
 <body>
 <header class="site"><div id="siteHeader"></div></header>
 <section><div class="container" id="pd"></div></section>
 <footer class="site"><div id="siteFooter"></div></footer>
-<script src="js/data.js?v=43"></script><script src="js/main.js?v=17"></script>
+<script src="js/data.js?v=44"></script><script src="js/main.js?v=18"></script>
 <script>
   const id=new URLSearchParams(location.search).get("id");
   const p=PRODUCTS.find(x=>x.id===id)||PRODUCTS[0];
@@ -83,7 +83,7 @@
           <div class="card-cat">${p.category}</div>
           <h1>${p.name}</h1>
           ${p.rating?`<div class="rating">★ ${p.rating} <small>(${p.reviews}) reviews</small></div>`:""}
-          <div class="price">${fmt(unit)} <span class="ws">${pak?"Sold in Pakistan only · Delivery Rs 280":(p.wholesale?(sel.mode==="wholesale"?`Bulk (min ${p.minWholesale} pcs)`:`Wholesale ${moneyWS(p.wholesale)}${p.minWholesale ? "" : " · quantity on request"}`):"Retail only")}</span></div>
+          <div class="price">${fmt(unit)} ${p.oldPrice&&sel.mode==="retail"?`<s class="compare-at">${pak?mPKR(p.oldPrice):money(p.oldPrice)}</s><span class="save-pill">SAVE ${pak?mPKR(p.oldPrice-p.price):money(p.oldPrice-p.price)}</span>`:""} <span class="ws">${pak?"Sold in Pakistan only · Delivery Rs 280":(p.wholesale?(sel.mode==="wholesale"?`Bulk (min ${p.minWholesale} pcs)`:`Wholesale ${moneyWS(p.wholesale)}${p.minWholesale ? "" : " · quantity on request"}`):"Retail only")}</span></div>
           <p style="color:var(--muted)">${p.desc}</p>
           <div class="mode-toggle">
             <div class="opt ${sel.mode==='retail'?'active':''}" onclick="pick('mode','retail')">🛍️ Single / Retail</div>

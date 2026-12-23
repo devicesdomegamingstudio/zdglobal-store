@@ -23,3 +23,11 @@ This archive contains the current store files as of 7 December 2026. Extract it 
 A pull request was previously opened at https://github.com/devicesdomegamingstudio/northloom-store/pull/1. Later local changes in this archive may not be included in that pull request.
 
 - Owner supplied clothing categories and canopy covers, listed in `SHOP_CATEGORIES` in `js/data.js`. Homepage has a moving category strip and shop has a category sidebar (horizontal on mobile). Empty categories say Coming Soon; assign products to matching `shopCategories` only when details are confirmed.
+
+## BIG SALE propagation — 2026-12-23 (second pass, on current remote)
+Work was redone on top of the current remote branch (the local snapshot was stale — the remote already had the Pakistan Only section, Next trousers, Pepco baby, Digital Designs, GTM analytics and SEO). Added:
+- Compare-at pricing on all 11 Pakistan Only items (Rs 3,200 → Rs 1,499): `oldPrice` in data.js; strikethrough on grid (mPKR-aware) and PDP with a SAVE Rs 1,701 pill (`.compare-at`, `.save-pill` in style.css).
+- Five new Pakistan Only products listed 2026-12-23 (not previously on the store): Atlanta 98 Ivory, plain dusty Mauve, Nothing To Declare black, Rhinestone Heather Grey, and the pink LA DOLCE VITA crewneck sweatshirt. AI male+female model imagery included; real garment photos in galleries; rs 1,499 each.
+- Homepage BIG SALE banner (`.sale-blast` in index.html + home.css): marquee, spinning “UP TO 60% OFF” badge, pulsing BIG SALE headline, giant outlined ZD GLOBAL, SVG spinning countdown ring (ends 2027-01-06 23:59 PKT; `js/home.js`).
+- Site-wide: animated sale strip injected into the shared header (js/main.js) + footer callout (`foot-sale`); products.html sale explainer; wholesale excludes sale items; about.html delivery + retail/wholesale notes; announcement bar now BIG SALE.
+- Old /tmp arena-coding-uploads flat-lays were traced back into assets/img/{atlanta-hoodie,mauve-hoodie,nothing-to-declare-hoodie,rhinestone-hoodie,la-dolce-vita-sweatshirt}/.

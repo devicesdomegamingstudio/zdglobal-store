@@ -27,7 +27,7 @@
 <title>Wholesale — ZD Global</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=15">
+<link rel="stylesheet" href="css/style.css?v=17">
 </head>
 <body>
 <header class="site"><div id="siteHeader"></div></header>
@@ -39,6 +39,7 @@
 </section>
 <section>
   <div class="container">
+    <div class="sale-note">✳ <strong>BIG SALE items</strong> (Pakistan Only hoodies &amp; sweatshirt, Rs 1,499) are retail exclusives and are <strong>not</strong> in the wholesale price list. Ask on WhatsApp if you want bulk pricing on them.</div>
     <div class="sec-head"><div><h2>Wholesale Prices</h2><p>Min 10 pieces per style · retail vs bulk</p></div></div>
     <div class="grid" id="wsGrid"></div>
     <div class="banner" style="margin-top:26px">
@@ -49,9 +50,9 @@
   </div>
 </section>
 <footer class="site"><div id="siteFooter"></div></footer>
-<script src="js/data.js?v=43"></script><script src="js/main.js?v=17"></script>
+<script src="js/data.js?v=44"></script><script src="js/main.js?v=18"></script>
 <script>
-  document.getElementById("wsGrid").innerHTML=PRODUCTS.map(p=>`
+  document.getElementById("wsGrid").innerHTML=PRODUCTS.filter(p=>p.wholesale!=null).map(p=>`
     <div class="card">
       <div class="thumb" style="background:${p.imageBg}">${thumbInner(p)}</div>
       <div class="card-body">

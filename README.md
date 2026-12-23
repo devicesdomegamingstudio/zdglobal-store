@@ -26,3 +26,6 @@ A static, animated e-commerce site. No backend needed — orders go via **WhatsA
 ## Notes
 - Currency switch is client-side (USD/GBP/EUR/AED/PKR). For live rates, update `STORE.rates`.
 - Reseller attribution uses `?ref=CODE` saved in the browser — for real tracking you'd add a simple backend/Google Sheet.
+
+## Current promotion — BIG SALE (2026-12-23)
+Homepage and every page header carry a BIG SALE strip: **UP TO 60% OFF** — Pakistan Only hoodies & sweatshirt at **Rs 1,499** (compare-at Rs 3,200). Sale items are **🇵🇰 Pakistan only**, delivered anywhere in Pakistan for **Rs 280**. The cart, checkout and WhatsApp order message switch to Pakistan delivery automatically for all-Pakistan-only carts. Countdown on the homepage runs to **2027-01-06 23:59 PKT** (edit `end` in `js/home.js`). Compare-at strikethrough renders automatically when a product has `oldPrice` (see the `pk-hoodie-*` / `la-dolce-vita-*` entries in `js/data.js`).

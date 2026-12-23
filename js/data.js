@@ -285,7 +285,7 @@ const PRODUCTS = [
   {
     id:"pk-hoodie-ski-brown", shopCategories:["pakistan-only"], group:"Apparel", category:"Hoodies",
     name:"\u2018SKI\u2019 Embroidered Fleece Hoodie — Brown", price:5.392086330935252, wholesale:null, minWholesale:0, pakistanOnly:true,
-    oldPrice:null, rating:null, reviews:0, badge:"Pakistan Only",
+    oldPrice:11.510791366906474, rating:null, reviews:0, badge:"Pakistan Only",
     colors:["Brown"], sizes:["S","M","L","XL","XXL"],
     desc:"Men's fleece hoodie (basic & fashion styles) with embroidered front graphic and kangaroo pocket. Fresh condition — brand new. 280 GSM heavyweight fleece, regular fit. Sold in Pakistan and shipped only within Pakistan — delivery Rs 280 anywhere in Pakistan. Confirm size and availability on WhatsApp before ordering.",
     image:"assets/img/pakistan-only/straight/pakistan-hoodie-ski-brown-straight.jpg", cardImage:"assets/img/pakistan-only/model/pk-hoodie-ski-brown/front.jpg", mainImage:"assets/img/pakistan-only/model/pk-hoodie-ski-brown/front.jpg", frames:["assets/img/pakistan-only/model/pk-hoodie-ski-brown/front.jpg","assets/img/pakistan-only/model/pk-hoodie-ski-brown/side-left.jpg","assets/img/pakistan-only/model/pk-hoodie-ski-brown/back.jpg","assets/img/pakistan-only/model/pk-hoodie-ski-brown/side-right.jpg"], aiViews:[{label:"Front · AI model illustration",src:"assets/img/pakistan-only/model/pk-hoodie-ski-brown/front.jpg"},{label:"Side · AI model illustration",src:"assets/img/pakistan-only/model/pk-hoodie-ski-brown/side-left.jpg"},{label:"Back · AI model illustration",src:"assets/img/pakistan-only/model/pk-hoodie-ski-brown/back.jpg"}], originalImage:"assets/img/pakistan-only/pakistan-hoodie-ski-brown.jpg", photoNote:"Model and angle views are AI illustrations; colors and details may differ. See the product photo and original for accuracy.", imageBg:"#ececea",
@@ -294,7 +294,7 @@ video:""
   {
     id:"pk-hoodie-lakelife-sage", shopCategories:["pakistan-only"], group:"Apparel", category:"Hoodies",
     name:"\u2018Lake Life Never Salty\u2019 Hoodie — Sage Green", price:5.392086330935252, wholesale:null, minWholesale:0, pakistanOnly:true,
-    oldPrice:null, rating:null, reviews:0, badge:"Pakistan Only",
+    oldPrice:11.510791366906474, rating:null, reviews:0, badge:"Pakistan Only",
     colors:["Sage green"], sizes:["S","M","L","XL","XXL"],
     desc:"Men's fleece hoodie (basic & fashion styles) with embroidered front graphic and kangaroo pocket. Fresh condition — brand new. 280 GSM heavyweight fleece, regular fit. Sold in Pakistan and shipped only within Pakistan — delivery Rs 280 anywhere in Pakistan. Confirm size and availability on WhatsApp before ordering.",
     image:"assets/img/pakistan-only/straight/pakistan-hoodie-lakelife-sage-straight.jpg", cardImage:"assets/img/pakistan-only/model/pk-hoodie-lakelife-sage/front.jpg", mainImage:"assets/img/pakistan-only/model/pk-hoodie-lakelife-sage/front.jpg", frames:["assets/img/pakistan-only/model/pk-hoodie-lakelife-sage/front.jpg","assets/img/pakistan-only/model/pk-hoodie-lakelife-sage/side-left.jpg","assets/img/pakistan-only/model/pk-hoodie-lakelife-sage/back.jpg","assets/img/pakistan-only/model/pk-hoodie-lakelife-sage/side-right.jpg"], aiViews:[{label:"Front · AI model illustration",src:"assets/img/pakistan-only/model/pk-hoodie-lakelife-sage/front.jpg"},{label:"Side · AI model illustration",src:"assets/img/pakistan-only/model/pk-hoodie-lakelife-sage/side-left.jpg"},{label:"Back · AI model illustration",src:"assets/img/pakistan-only/model/pk-hoodie-lakelife-sage/back.jpg"}], originalImage:"assets/img/pakistan-only/pakistan-hoodie-lakelife-sage.jpg", photoNote:"Model and angle views are AI illustrations; colors and details may differ. See the product photo and original for accuracy.", imageBg:"#e8ebe6",
@@ -303,7 +303,7 @@ video:""
   {
     id:"pk-hoodie-lakelife-olive", shopCategories:["pakistan-only"], group:"Apparel", category:"Hoodies",
     name:"\u2018Lake Life Never Salty\u2019 Hoodie — Olive Green", price:5.392086330935252, wholesale:null, minWholesale:0, pakistanOnly:true,
-    oldPrice:null, rating:null, reviews:0, badge:"Pakistan Only",
+    oldPrice:11.510791366906474, rating:null, reviews:0, badge:"Pakistan Only",
     colors:["Olive green"], sizes:["S","M","L","XL","XXL"],
     desc:"Men's fleece hoodie (basic & fashion styles) with embroidered front graphic and kangaroo pocket. Fresh condition — brand new. 280 GSM heavyweight fleece, regular fit. Sold in Pakistan and shipped only within Pakistan — delivery Rs 280 anywhere in Pakistan. Confirm size and availability on WhatsApp before ordering.",
     image:"assets/img/pakistan-only/straight/pakistan-hoodie-lakelife-olive-straight.jpg", cardImage:"assets/img/pakistan-only/model/pk-hoodie-lakelife-olive/front.jpg", mainImage:"assets/img/pakistan-only/model/pk-hoodie-lakelife-olive/front.jpg", frames:["assets/img/pakistan-only/model/pk-hoodie-lakelife-olive/front.jpg","assets/img/pakistan-only/model/pk-hoodie-lakelife-olive/side-left.jpg","assets/img/pakistan-only/model/pk-hoodie-lakelife-olive/back.jpg","assets/img/pakistan-only/model/pk-hoodie-lakelife-olive/side-right.jpg"], aiViews:[{label:"Front · AI model illustration",src:"assets/img/pakistan-only/model/pk-hoodie-lakelife-olive/front.jpg"},{label:"Side · AI model illustration",src:"assets/img/pakistan-only/model/pk-hoodie-lakelife-olive/side-left.jpg"},{label:"Back · AI model illustration",src:"assets/img/pakistan-only/model/pk-hoodie-lakelife-olive/back.jpg"}], originalImage:"assets/img/pakistan-only/pakistan-hoodie-lakelife-olive.jpg", photoNote:"Model and angle views are AI illustrations; colors and details may differ. See the product photo and original for accuracy.", imageBg:"#e6e8e3",
@@ -312,7 +312,7 @@ video:""
   {
     id:"pk-hoodie-northern-neck-pink", shopCategories:["pakistan-only"], group:"Apparel", category:"Hoodies",
     name:"\u2018Northern Neck\u2019 Embroidered Hoodie — Dusty Pink", price:5.392086330935252, wholesale:null, minWholesale:0, pakistanOnly:true,
-    oldPrice:null, rating:null, reviews:0, badge:"Pakistan Only",
+    oldPrice:11.510791366906474, rating:null, reviews:0, badge:"Pakistan Only",
     colors:["Dusty pink"], sizes:["S","M","L","XL","XXL"],
     desc:"Men's fleece hoodie (basic & fashion styles) with embroidered front graphic and kangaroo pocket. Fresh condition — brand new. 280 GSM heavyweight fleece, regular fit. Sold in Pakistan and shipped only within Pakistan — delivery Rs 280 anywhere in Pakistan. Confirm size and availability on WhatsApp before ordering.",
     image:"assets/img/pakistan-only/straight/pakistan-hoodie-northern-neck-pink-straight.jpg", cardImage:"assets/img/pakistan-only/model/pk-hoodie-northern-neck-pink/front.jpg", mainImage:"assets/img/pakistan-only/model/pk-hoodie-northern-neck-pink/front.jpg", frames:["assets/img/pakistan-only/model/pk-hoodie-northern-neck-pink/front.jpg","assets/img/pakistan-only/model/pk-hoodie-northern-neck-pink/side-left.jpg","assets/img/pakistan-only/model/pk-hoodie-northern-neck-pink/back.jpg","assets/img/pakistan-only/model/pk-hoodie-northern-neck-pink/side-right.jpg"], aiViews:[{label:"Front · AI model illustration",src:"assets/img/pakistan-only/model/pk-hoodie-northern-neck-pink/front.jpg"},{label:"Side · AI model illustration",src:"assets/img/pakistan-only/model/pk-hoodie-northern-neck-pink/side-left.jpg"},{label:"Back · AI model illustration",src:"assets/img/pakistan-only/model/pk-hoodie-northern-neck-pink/back.jpg"}], originalImage:"assets/img/pakistan-only/pakistan-hoodie-northern-neck-pink.jpg", photoNote:"Model and angle views are AI illustrations; colors and details may differ. See the product photo and original for accuracy.", imageBg:"#ede7e6",
@@ -321,7 +321,7 @@ video:""
   {
     id:"pk-hoodie-hilton-head-blue", shopCategories:["pakistan-only"], group:"Apparel", category:"Hoodies",
     name:"\u2018Hilton Head\u2019 Octopus Hoodie — Light Blue", price:5.392086330935252, wholesale:null, minWholesale:0, pakistanOnly:true,
-    oldPrice:null, rating:null, reviews:0, badge:"Pakistan Only",
+    oldPrice:11.510791366906474, rating:null, reviews:0, badge:"Pakistan Only",
     colors:["Light blue"], sizes:["S","M","L","XL","XXL"],
     desc:"Men's fleece hoodie (basic & fashion styles) with printed octopus graphic and kangaroo pocket. Fresh condition — brand new. 280 GSM heavyweight fleece, regular fit. Sold in Pakistan and shipped only within Pakistan — delivery Rs 280 anywhere in Pakistan. Confirm size and availability on WhatsApp before ordering.",
     image:"assets/img/pakistan-only/straight/pakistan-hoodie-hilton-head-blue-straight.jpg", cardImage:"assets/img/pakistan-only/model/pk-hoodie-hilton-head-blue/front.jpg", mainImage:"assets/img/pakistan-only/model/pk-hoodie-hilton-head-blue/front.jpg", frames:["assets/img/pakistan-only/model/pk-hoodie-hilton-head-blue/front.jpg","assets/img/pakistan-only/model/pk-hoodie-hilton-head-blue/side-left.jpg","assets/img/pakistan-only/model/pk-hoodie-hilton-head-blue/back.jpg","assets/img/pakistan-only/model/pk-hoodie-hilton-head-blue/side-right.jpg"], aiViews:[{label:"Front · AI model illustration",src:"assets/img/pakistan-only/model/pk-hoodie-hilton-head-blue/front.jpg"},{label:"Side · AI model illustration",src:"assets/img/pakistan-only/model/pk-hoodie-hilton-head-blue/side-left.jpg"},{label:"Back · AI model illustration",src:"assets/img/pakistan-only/model/pk-hoodie-hilton-head-blue/back.jpg"}], originalImage:"assets/img/pakistan-only/pakistan-hoodie-hilton-head-blue.jpg", photoNote:"Model and angle views are AI illustrations; colors and details may differ. See the product photo and original for accuracy.", imageBg:"#e9edf1",
@@ -330,10 +330,70 @@ video:""
   {
     id:"pk-hoodie-tahoe-love-beige", shopCategories:["pakistan-only"], group:"Apparel", category:"Hoodies",
     name:"\u2018Tahoe Love\u2019 Chenille Hoodie — Beige", price:5.392086330935252, wholesale:null, minWholesale:0, pakistanOnly:true,
-    oldPrice:null, rating:null, reviews:0, badge:"Pakistan Only",
+    oldPrice:11.510791366906474, rating:null, reviews:0, badge:"Pakistan Only",
     colors:["Beige"], sizes:["S","M","L","XL","XXL"],
     desc:"Men's fleece hoodie (basic & fashion styles) with chenille front lettering and kangaroo pocket. Fresh condition — brand new. 280 GSM heavyweight fleece, regular fit. Sold in Pakistan and shipped only within Pakistan — delivery Rs 280 anywhere in Pakistan. Confirm size and availability on WhatsApp before ordering.",
     image:"assets/img/pakistan-only/straight/pakistan-hoodie-tahoe-love-beige-straight.jpg", cardImage:"assets/img/pakistan-only/model/pk-hoodie-tahoe-love-beige/front.jpg", mainImage:"assets/img/pakistan-only/model/pk-hoodie-tahoe-love-beige/front.jpg", frames:["assets/img/pakistan-only/model/pk-hoodie-tahoe-love-beige/front.jpg","assets/img/pakistan-only/model/pk-hoodie-tahoe-love-beige/side-left.jpg","assets/img/pakistan-only/model/pk-hoodie-tahoe-love-beige/back.jpg","assets/img/pakistan-only/model/pk-hoodie-tahoe-love-beige/side-right.jpg"], aiViews:[{label:"Front · AI model illustration",src:"assets/img/pakistan-only/model/pk-hoodie-tahoe-love-beige/front.jpg"},{label:"Side · AI model illustration",src:"assets/img/pakistan-only/model/pk-hoodie-tahoe-love-beige/side-left.jpg"},{label:"Back · AI model illustration",src:"assets/img/pakistan-only/model/pk-hoodie-tahoe-love-beige/back.jpg"}], originalImage:"assets/img/pakistan-only/pakistan-hoodie-tahoe-love-beige.jpg", photoNote:"Model and angle views are AI illustrations; colors and details may differ. See the product photo and original for accuracy.", imageBg:"#efede9",
 video:""
+  },
+  {
+    id:"pk-hoodie-atlanta-ivory", shopCategories:["pakistan-only"], group:"Apparel", category:"Hoodies",
+    name:"“Atlanta 98 — United States” Fleece Hoodie — Ivory", price:5.392086330935252, wholesale:null, minWholesale:0, pakistanOnly:true,
+    oldPrice:11.510791366906474, rating:null, reviews:0, badge:"Pakistan Only",
+    colors:["Ivory"], sizes:["S","M","L","XL","XXL"],
+    desc:"Men's oversized washed-fleece pullover hoodie. Front: navy script “Atlanta” over “GEORGIA” block letters. Back: “ATLANTA 98” varsity numerals over “United States” script. Sold in Pakistan and shipped only within Pakistan — delivery Rs 280 anywhere in Pakistan. Confirm colour, size and availability on WhatsApp before ordering. Model images are AI illustrations; see the real photos in the gallery.",
+    image:"assets/img/atlanta-hoodie/front.jpeg", cardImage:"assets/img/atlanta-hoodie/female-ai.jpg", mainImage:"assets/img/atlanta-hoodie/female-ai.jpg", aiModel:"assets/img/atlanta-hoodie/male-ai.jpg", imageBg:"#efe9dd",
+    aiViews:[{label:"Front · AI male model",src:"assets/img/atlanta-hoodie/male-ai.jpg"},{label:"Front · AI female model",src:"assets/img/atlanta-hoodie/female-ai.jpg"}], frames:[], video:"",
+    gallery:[{src:"assets/img/atlanta-hoodie/front.jpeg",label:"Front · real photo",original:"assets/img/atlanta-hoodie/front.jpeg"},{src:"assets/img/atlanta-hoodie/back.jpeg",label:"Back · real photo",original:"assets/img/atlanta-hoodie/back.jpeg"}],
+    originalImage:"assets/img/atlanta-hoodie/front.jpeg", photoNote:"Model views are AI illustrations; colors and details may differ. See the original photos for accuracy.",
+    galleryNote:"Real photos of the actual stock — print exactly as shown. Confirm on WhatsApp.", galleryOriginalLabel:"View original photos ↗"
+  },
+  {
+    id:"pk-hoodie-mauve-plain", shopCategories:["pakistan-only"], group:"Apparel", category:"Hoodies",
+    name:"Plain Dusty Mauve Fleece Hoodie", price:5.392086330935252, wholesale:null, minWholesale:0, pakistanOnly:true,
+    oldPrice:11.510791366906474, rating:null, reviews:0, badge:"Pakistan Only",
+    colors:["Dusty Mauve"], sizes:["S","M","L","XL","XXL"],
+    desc:"Men's oversized dusty-mauve pullover hoodie with zero prints — garment-washed look, dropped shoulders, kangaroo pocket, wide ribbed hem. Sold in Pakistan and shipped only within Pakistan — delivery Rs 280 anywhere in Pakistan. Confirm colour, size and availability on WhatsApp before ordering. Model images are AI illustrations; see the real photos in the gallery.",
+    image:"assets/img/mauve-hoodie/front.jpeg", cardImage:"assets/img/mauve-hoodie/female-ai.jpg", mainImage:"assets/img/mauve-hoodie/female-ai.jpg", aiModel:"assets/img/mauve-hoodie/male-ai.jpg", imageBg:"#eadfe3",
+    aiViews:[{label:"Front · AI male model",src:"assets/img/mauve-hoodie/male-ai.jpg"},{label:"Front · AI female model",src:"assets/img/mauve-hoodie/female-ai.jpg"}], frames:[], video:"",
+    gallery:[{src:"assets/img/mauve-hoodie/front.jpeg",label:"Front · real photo",original:"assets/img/mauve-hoodie/front.jpeg"},{src:"assets/img/mauve-hoodie/back.jpeg",label:"Back · real photo",original:"assets/img/mauve-hoodie/back.jpeg"}],
+    originalImage:"assets/img/mauve-hoodie/front.jpeg", photoNote:"Model views are AI illustrations; colors and details may differ. See the original photos for accuracy.",
+    galleryNote:"Real photos of the actual stock. Confirm on WhatsApp.", galleryOriginalLabel:"View original photos ↗"
+  },
+  {
+    id:"pk-hoodie-nothing-to-declare-black", shopCategories:["pakistan-only"], group:"Apparel", category:"Hoodies",
+    name:"“Nothing To Declare” Fleece Hoodie — Black", price:5.392086330935252, wholesale:null, minWholesale:0, pakistanOnly:true,
+    oldPrice:11.510791366906474, rating:null, reviews:0, badge:"Pakistan Only",
+    colors:["Black"], sizes:["S","M","L","XL","XXL"],
+    desc:"Men's oversized jet-black pullover hoodie with the signature white “NOTHING / TO DECLARE” chest print; plain back. Kangaroo pocket, wide ribbed hem. Sold in Pakistan and shipped only within Pakistan — delivery Rs 280 anywhere in Pakistan. Confirm size and availability on WhatsApp before ordering. Model images are AI illustrations; see the real photos in the gallery.",
+    image:"assets/img/nothing-to-declare-hoodie/front.jpeg", cardImage:"assets/img/nothing-to-declare-hoodie/female-ai.jpg", mainImage:"assets/img/nothing-to-declare-hoodie/female-ai.jpg", aiModel:"assets/img/nothing-to-declare-hoodie/male-ai.jpg", imageBg:"#e8e8e8",
+    aiViews:[{label:"Front · AI male model",src:"assets/img/nothing-to-declare-hoodie/male-ai.jpg"},{label:"Front · AI female model",src:"assets/img/nothing-to-declare-hoodie/female-ai.jpg"}], frames:[], video:"",
+    gallery:[{src:"assets/img/nothing-to-declare-hoodie/front.jpeg",label:"Front · real photo",original:"assets/img/nothing-to-declare-hoodie/front.jpeg"},{src:"assets/img/nothing-to-declare-hoodie/back.jpeg",label:"Back · real photo",original:"assets/img/nothing-to-declare-hoodie/back.jpeg"}],
+    originalImage:"assets/img/nothing-to-declare-hoodie/front.jpeg", photoNote:"Model views are AI illustrations; colors and details may differ. See the original photos for accuracy.",
+    galleryNote:"Real photos of the actual stock — print exactly as shown. Confirm on WhatsApp.", galleryOriginalLabel:"View original photos ↗"
+  },
+  {
+    id:"pk-hoodie-rhinestone-grey", shopCategories:["pakistan-only"], group:"Apparel", category:"Hoodies",
+    name:"Rhinestone Scatter Fleece Hoodie — Heather Grey", price:5.392086330935252, wholesale:null, minWholesale:0, pakistanOnly:true,
+    oldPrice:11.510791366906474, rating:null, reviews:0, badge:"Pakistan Only",
+    colors:["Heather Grey"], sizes:["S","M","L","XL","XXL"],
+    desc:"Men's heather-grey marled oversized pullover hoodie with a hand-finished scatter of silver rhinestones across the chest, mid-torso and kangaroo pocket — and down ONE sleeve only; the other sleeve is 100% plain. Back carries a rhinestone scatter across the upper back. Sold in Pakistan and shipped only within Pakistan — delivery Rs 280 anywhere in Pakistan. Confirm size and availability on WhatsApp before ordering. Model images are AI illustrations; see the real photos in the gallery.",
+    image:"assets/img/rhinestone-hoodie/front.jpeg", cardImage:"assets/img/rhinestone-hoodie/female-ai.jpg", mainImage:"assets/img/rhinestone-hoodie/female-ai.jpg", aiModel:"assets/img/rhinestone-hoodie/male-ai.jpg", imageBg:"#eceae4",
+    aiViews:[{label:"Front · AI male model",src:"assets/img/rhinestone-hoodie/male-ai.jpg"},{label:"Front · AI female model",src:"assets/img/rhinestone-hoodie/female-ai.jpg"}], frames:[], video:"",
+    gallery:[{src:"assets/img/rhinestone-hoodie/front.jpeg",label:"Front · real photo",original:"assets/img/rhinestone-hoodie/front.jpeg"},{src:"assets/img/rhinestone-hoodie/back.jpeg",label:"Back · real photo",original:"assets/img/rhinestone-hoodie/back.jpeg"},{src:"assets/img/rhinestone-hoodie/detail.jpeg",label:"Rhinestone detail · real photo",original:"assets/img/rhinestone-hoodie/detail.jpeg"}],
+    originalImage:"assets/img/rhinestone-hoodie/detail.jpeg", photoNote:"Model views are AI illustrations; rhinestone layout may differ slightly. See the original photos for accuracy.",
+    galleryNote:"Real photos of the actual stock — one-sleeve rhinestone layout exactly as shown. Confirm on WhatsApp.", galleryOriginalLabel:"View original photos ↗"
+  },
+  {
+    id:"la-dolce-vita-sweatshirt-pink", shopCategories:["pakistan-only"], group:"Apparel", category:"Sweatshirts",
+    name:"“LA DOLCE VITA” Pink Sweatshirt", price:5.392086330935252, wholesale:null, minWholesale:0, pakistanOnly:true,
+    oldPrice:11.510791366906474, rating:null, reviews:0, badge:"Pakistan Only",
+    colors:["Pink"], sizes:["S","M","L","XL","XXL"],
+    desc:"Unisex soft-pink oversized crewneck sweatshirt. Front: cream print — “It is what it is” above a four-panel fruit and daisy illustration with “LA DOLCE VITA” brush script. Back: clean, with a small champagne-gold embroidered four-line text on the upper back. Sold in Pakistan and shipped only within Pakistan — delivery Rs 280 anywhere in Pakistan. Confirm size and availability on WhatsApp before ordering. Model images are AI illustrations; see the real photos in the gallery.",
+    image:"assets/img/la-dolce-vita-sweatshirt/front.jpeg", cardImage:"assets/img/la-dolce-vita-sweatshirt/female-ai.jpg", mainImage:"assets/img/la-dolce-vita-sweatshirt/female-ai.jpg", aiModel:"assets/img/la-dolce-vita-sweatshirt/male-ai.jpg", imageBg:"#f7e3e7",
+    aiViews:[{label:"Front · AI male model",src:"assets/img/la-dolce-vita-sweatshirt/male-ai.jpg"},{label:"Front · AI female model",src:"assets/img/la-dolce-vita-sweatshirt/female-ai.jpg"}], frames:[], video:"",
+    gallery:[{src:"assets/img/la-dolce-vita-sweatshirt/front.jpeg",label:"Front · real photo",original:"assets/img/la-dolce-vita-sweatshirt/front.jpeg"},{src:"assets/img/la-dolce-vita-sweatshirt/back.jpeg",label:"Back · real photo",original:"assets/img/la-dolce-vita-sweatshirt/back.jpeg"},{src:"assets/img/la-dolce-vita-sweatshirt/back-detail.jpeg",label:"Back embroidery · real photo",original:"assets/img/la-dolce-vita-sweatshirt/back-detail.jpeg"}],
+    originalImage:"assets/img/la-dolce-vita-sweatshirt/front.jpeg", photoNote:"Model views are AI illustrations; print details may differ. See the original photos for accuracy.",
+    galleryNote:"Real photos of the actual stock — front print exactly as shown. Confirm on WhatsApp.", galleryOriginalLabel:"View original photos ↗"
   }
 ];
